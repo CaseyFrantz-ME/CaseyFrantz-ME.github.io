@@ -1,72 +1,153 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Casey Frantz</title>
-  <meta name="description" content="Casey Frantz, mechanical engineering student at the University of Washington. Robotics and motors." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&display=swap" />
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Casey Frantz · Mechanical engineering portfolio</title>
+  <style>
+    @font-face {
+      font-family: Archivo;
+      src: url("fonts/archivo-400-800.woff2") format("woff2");
+      font-weight: 400 800;
+      font-display: swap;
+    }
+    * { box-sizing: border-box; }
+    html { color-scheme: light; }
+    body {
+      margin: 0;
+      color: #222c34;
+      background: #fff;
+      font: 16px/1.55 Archivo, Arial, sans-serif;
+    }
+    .page { max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 68px) 36px; }
+    header { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: 22px; padding: 43px 0 32px; }
+    h1, h2, h3, p, figure { margin: 0; }
+    h1 { font-size: clamp(30px, 3vw, 40px); line-height: 1.12; letter-spacing: -.035em; font-weight: 580; }
+    .roles { margin-top: 7px; color: #4c5b65; }
+    .roles span { display: inline-block; }
+    .intro { margin-top: 17px; max-width: 72ch; color: #36444e; }
+    nav { display: flex; gap: 25px; }
+    a, summary { color: #365771; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+    a:hover, summary:hover { color: #173d59; text-decoration: underline; }
+    a:focus-visible, summary:focus-visible { outline: 2px solid #365771; outline-offset: 5px; }
+    nav a { font-size: 15px; }
+    main { border-top: 1px solid #bac4ca; }
+    h2 { font-size: 21px; line-height: 1.25; font-weight: 570; letter-spacing: -.018em; padding: 27px 0 17px; }
+    article {
+      display: grid;
+      grid-template-columns: minmax(270px, 0.86fr) minmax(0, 1.25fr);
+      column-gap: clamp(26px, 5vw, 66px);
+      align-items: center;
+      padding: 23px 0 22px;
+      border-top: 1px solid #dce1e4;
+    }
+    h3 { font-size: clamp(21px, 2vw, 25px); line-height: 1.19; letter-spacing: -.025em; font-weight: 560; }
+    .summary { margin-top: 9px; color: #47545e; max-width: 49ch; }
+    .range { white-space: nowrap; }
+    .project-link { display: inline-block; margin-top: 11px; font-size: 14px; }
+    .images { display: grid; grid-template-columns: .92fr 1.2fr; gap: 12px; }
+    figure { min-width: 0; }
+    figure img {
+      width: 100%; height: clamp(136px, 11vw, 155px); display: block;
+      object-fit: cover; border: 1px solid #dce1e4; border-radius: 2px;
+    }
+    .cad img { object-fit: contain; background: white; }
+    .machining img { object-position: 50% 53%; }
+    figcaption { margin-top: 6px; color: #52606b; font-size: 13px; line-height: 1.35; }
+    details { border-top: 1px solid #bac4ca; padding-top: 17px; }
+    summary { cursor: pointer; width: fit-content; font-size: 15px; }
+    ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px 22px; padding: 2px 0 0; list-style: none; }
+    ::selection { background: #dce7ee; color: #1e303c; }
+    @media (max-width: 720px) {
+      header { grid-template-columns: 1fr; gap: 13px; padding: 25px 0 21px; }
+      .roles { font-size: 15px; line-height: 1.45; }
+      .intro { margin-top: 13px; }
+      nav { gap: 19px; }
+      nav a { font-size: 14px; padding-block: 2px; }
+      h2 { padding: 19px 0 12px; font-size: 19px; }
+      article { grid-template-columns: 1fr; padding: 20px 0; row-gap: 14px; }
+      .summary { margin-top: 6px; }
+      .project-link { margin-top: 6px; }
+      .images { gap: 8px; }
+      figure img { height: clamp(104px, 28vw, 172px); }
+      figcaption { font-size: 12px; }
+    }
+  </style>
 </head>
-<body class="home">
-  <header class="hero">
-    <div class="hero-frame">
-      <img class="hero-img" src="img/banner.jpg" alt="Casey Frantz working on the team's robot in the pits at the FIRST Robotics world championship">
-      <div class="hero-card">
-        <p class="eyebrow">Portfolio</p>
+<body>
+  <div class="page">
+    <header>
+      <div>
         <h1>Casey Frantz</h1>
-        <p class="hero-sub">Mechanical engineering student, University of Washington</p>
+        <p class="roles"><span>Engineering Intern @ Westmag |</span> <span>AMP Hardware Hackathons @ UW |</span> <span>Mechanical @ ARUW</span></p>
+        <p class="intro">I got my start in FIRST Robotics, and I still enjoy taking a mechanism from CAD to the machine shop and seeing how it performs. My work ranges from improving motor test equipment to building a tennis robot with my team in a 24-hour hackathon at UW.</p>
       </div>
-    </div>
-  </header>
-  <div class="layout">
-  <nav class="sidebar">
-    <ul class="nav">
-      <li><a href="index.html" class="active" aria-current="page">About</a></li>
-      <li class="section-label">Projects</li>
-      <li><a href="motor-test-chamber.html">Motor Test Chamber</a></li>
-      <li><a href="mr30-soldering.html">MR30 Soldering Machine</a></li>
-      <li><a href="tennis-buddy.html">Tennis Buddy</a></li>
-      <li><a href="fall-prevention-harness.html">Fall-Prevention Harness</a></li>
-      <li><a href="arc-robotics.html">ARC Robotics</a></li>
-      <li><a href="frc-lead.html">FRC Mechanical Lead</a></li>
-      <li><a href="frc-mentor.html">FRC Design Mentor</a></li>
-      <li><a href="nerf-turret.html">Nerf Turret</a></li>
-      <li><a href="swerve-drive.html">Swerve Drive</a></li>
-      <li><a href="flashlight.html">Flashlight</a></li>
-      <li><a href="bldc-motor.html">BLDC Motor</a></li>
-      <li><a href="battlebot.html">Battlebot</a></li>
-    </ul>
-    <p class="pdf-link"><a href="casey-frantz-portfolio.pdf">Portfolio PDF &rarr;</a></p>
-  </nav>
-  <main class="content">
-    <div class="prose">
-      <h2>About</h2>
-      <p>I'm a mechanical engineering student at the University of Washington. I design mechanisms, make parts, and work through the details that turn a CAD model into reliable hardware.</p>
-      <p>During my internship, I improved a motor endurance test chamber and built a machine for soldering MR30 wire harnesses. That work covered cooling, wiring, controls, fixtures, and the operator process. I like getting those pieces to work together, then seeing the difference in cycle time and reliability.</p>
-      <p>Robotics is where much of this started. I led manufacturing for a FIRST Robotics team that reached the world championship and later mentored students through their own designs. At UW, I've worked on the ARC robot's two-axis wrist, built Tennis Buddy in a 24-hour hackathon, and designed a fall-prevention harness concept with a teammate for an ASME CADathon.</p>
-      <p>Each project has its own page with photos and details about my role. You can also browse the updated <a href="casey-frantz-portfolio.pdf">visual portfolio (PDF)</a>.</p>
-    </div>
-    <section class="projects">
-      <h2>Projects</h2>
-      <div class="cards">
-        <a class="card" href="motor-test-chamber.html"><div class="card-img"><img src="img/chamber-build.jpg" alt="" loading="lazy"></div><div class="card-body"><div class="card-title">Motor Life Test Chamber</div><div class="card-meta">Internship</div></div></a>
-        <a class="card" href="mr30-soldering.html"><div class="card-img"><img src="img/soldering-machine.jpg" alt="" loading="lazy"></div><div class="card-body"><div class="card-title">MR30 Soldering Machine</div><div class="card-meta">Internship</div></div></a>
-        <a class="card" href="tennis-buddy.html"><div class="card-img"><img src="img/tennis-build.jpg" alt="" loading="lazy"></div><div class="card-body"><div class="card-title">Tennis Buddy</div><div class="card-meta">24-hour hardware hackathon</div></div></a>
-        <a class="card" href="fall-prevention-harness.html"><div class="card-img"><img src="img/harness-carrier.jpg" alt="" loading="lazy"></div><div class="card-body"><div class="card-title">Fall-Prevention Harness</div><div class="card-meta">ASME CADathon · First place</div></div></a>
-        <a class="card" href="arc-robotics.html"><div class="card-img"><img src="img/arc-robot.jpg" alt="" loading="lazy"></div><div class="card-body"><div class="card-title">ARC Robotics</div><div class="card-meta">UW · Advanced Robotics</div></div></a>
-        <a class="card" href="frc-lead.html"><div class="card-img"><img src="img/lead-robot.jpg" alt="" loading="lazy"></div><div class="card-body"><div class="card-title">FRC Mechanical Lead</div><div class="card-meta">2023 season</div></div></a>
-        <a class="card" href="frc-mentor.html"><div class="card-img"><img src="img/mentor-robot.jpg" alt="" loading="lazy"></div><div class="card-body"><div class="card-title">FRC Design Mentor</div><div class="card-meta">2025 season</div></div></a>
-        <a class="card" href="nerf-turret.html"><div class="card-img"><img src="img/turret-photo.jpg" alt="" loading="lazy"></div><div class="card-body"><div class="card-title">Nerf Turret</div><div class="card-meta">Hackathon · 2nd of 40 teams</div></div></a>
-        <a class="card" href="swerve-drive.html"><div class="card-img"><img src="img/swerve-modules.jpg" alt="" loading="lazy"></div><div class="card-body"><div class="card-title">Swerve Drive</div><div class="card-meta">Personal design project</div></div></a>
-        <a class="card" href="flashlight.html"><div class="card-img"><img src="img/flashlight-fea.jpg" alt="" loading="lazy"></div><div class="card-body"><div class="card-title">Flashlight</div><div class="card-meta">Class project</div></div></a>
-        <a class="card" href="bldc-motor.html"><div class="card-img"><img src="img/bldc-print.jpg" alt="" loading="lazy"></div><div class="card-body"><div class="card-title">BLDC Motor</div><div class="card-meta">Learning project, in progress</div></div></a>
-        <a class="card" href="battlebot.html"><div class="card-img"><img src="img/battlebot-cad.jpg" alt="" loading="lazy"></div><div class="card-body"><div class="card-title">Battlebot</div><div class="card-meta">Crimson Robotics</div></div></a>
-      </div>
-    </section>
-  </main>
+      <nav aria-label="Portfolio">
+        <a href="about.html">About</a>
+        <a href="casey-frantz-portfolio.pdf">Portfolio PDF</a>
+      </nav>
+    </header>
+    <main>
+      <h2>Selected projects</h2>
+      <article>
+        <div>
+          <h3>MR30 soldering machine</h3>
+          <p class="summary">I designed and built fixtures for soldering wire harnesses. The rebuilt machine reduced scrap from over 70% to <span class="range">10–20%</span> and produced one harness every 12 seconds.</p>
+          <a class="project-link" href="mr30-soldering.html" aria-label="View MR30 soldering machine project">View project</a>
+        </div>
+        <div class="images">
+          <figure class="cad"><img src="img/soldering-cad.jpg" alt="CAD assembly of the fixture and its actuators"><figcaption>Fixture and actuator layout</figcaption></figure>
+          <figure><img src="img/soldering-fixture.jpg" alt="Close-up of the soldering needles above the connector"><figcaption>Connector fixture on the machine</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <div>
+          <h3>Motor life test chamber</h3>
+          <p class="summary">I added cooling channels to the motor mounts and reorganized the bench around the operator’s test sequence. Cycle time fell from ten minutes to four.</p>
+          <a class="project-link" href="motor-test-chamber.html" aria-label="View motor life test chamber project">View project</a>
+        </div>
+        <div class="images">
+          <figure class="cad"><img src="img/chamber-cooling.jpg" alt="Cross section of an air channel through a motor mount"><figcaption>Motor mount cooling channel</figcaption></figure>
+          <figure><img src="img/chamber-after.jpg" alt="Reorganized motor test bench with monitors and jigs"><figcaption>Operator test bench</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <div>
+          <h3>Engineer Mk1 two-axis wrist</h3>
+          <p class="summary">I designed, machined, and assembled the wrist for our competition robot. A slip ring allows continuous roll, and the pitch axis travels through 180°.</p>
+          <a class="project-link" href="arc-robotics.html" aria-label="View Engineer Mk1 wrist project">View project</a>
+        </div>
+        <div class="images">
+          <figure class="cad"><img src="img/arc-wrist.jpg" alt="CAD assembly of the two-axis wrist and gear train"><figcaption>Two-axis wrist assembly</figcaption></figure>
+          <figure class="machining"><img src="img/arc-milling.jpg" alt="Part held on a fixture plate in the mill"><figcaption>Machining on a fixture plate</figcaption></figure>
+        </div>
+      </article>
+      <article>
+        <div>
+          <h3>Engineer Mk2 robotic wrist</h3>
+          <p class="summary">I’m designing a three-axis wrist for a telescoping robot arm. The roll–pitch–roll assembly weighs 749 g in CAD, excluding the gripper. I used simulation to compare how much stiffness different plate cutouts cost in exchange for weight savings.</p>
+          <a class="project-link" href="engineer-mk2-wrist.html" aria-label="View Engineer Mk2 robotic wrist project">View project</a>
+        </div>
+        <div class="images">
+          <figure class="cad"><img src="img/mk1-wrist-studio.png" alt="Rendered three-axis wrist"><figcaption>Wrist assembly in CAD</figcaption></figure>
+          <figure class="cad"><img src="img/mk1-wrist-six-views.jpg" alt="Six views of the assembly"><figcaption>Assembly views</figcaption></figure>
+        </div>
+      </article>
+      <details>
+        <summary>More projects (9)</summary>
+        <ul>
+          <li><a href="tennis-buddy.html">Tennis Buddy</a></li>
+          <li><a href="fall-prevention-harness.html">Fall-prevention harness concept</a></li>
+          <li><a href="frc-lead.html">FRC mechanical lead</a></li>
+          <li><a href="frc-mentor.html">FRC design mentor</a></li>
+          <li><a href="nerf-turret.html">Nerf turret</a></li>
+          <li><a href="swerve-drive.html">Swerve drive</a></li>
+          <li><a href="flashlight.html">Flashlight</a></li>
+          <li><a href="bldc-motor.html">BLDC motor</a></li>
+          <li><a href="battlebot.html">Battlebot</a></li>
+        </ul>
+      </details>
+    </main>
   </div>
 </body>
 </html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Engineer Mk2 robotic wrist — Casey Frantz</title>
+  <meta name="description" content="Casey Frantz, mechanical engineering student at the University of Washington. Robotics and motors." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&display=swap" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="layout">
+  <nav class="sidebar">
+    <p class="name"><a href="index.html">Casey Frantz</a></p>
+    <p class="role">Mechanical engineering student, University of Washington</p>
+    <ul class="nav">
+      <li><a href="about.html">About</a></li>
+      <li class="section-label">Projects</li>
+      <li><a href="engineer-mk2-wrist.html" class="active" aria-current="page">Engineer Mk2 Wrist</a></li>
+      <li><a href="motor-test-chamber.html">Motor Test Chamber</a></li>
+      <li><a href="mr30-soldering.html">MR30 Soldering Machine</a></li>
+      <li><a href="tennis-buddy.html">Tennis Buddy</a></li>
+      <li><a href="fall-prevention-harness.html">Fall-Prevention Harness</a></li>
+      <li><a href="arc-robotics.html">Engineer Mk1</a></li>
+      <li><a href="frc-lead.html">FRC Mechanical Lead</a></li>
+      <li><a href="frc-mentor.html">FRC Design Mentor</a></li>
+      <li><a href="nerf-turret.html">Nerf Turret</a></li>
+      <li><a href="swerve-drive.html">Swerve Drive</a></li>
+      <li><a href="flashlight.html">Flashlight</a></li>
+      <li><a href="bldc-motor.html">BLDC Motor</a></li>
+      <li><a href="battlebot.html">Battlebot</a></li>
+    </ul>
+    <p class="pdf-link"><a href="casey-frantz-portfolio.pdf">Portfolio PDF &rarr;</a></p>
+  </nav>
+  <main class="content">
+    <a class="back" href="index.html">&larr; Portfolio</a>
+    <h1>Engineer Mk2 robotic wrist</h1>
+    <p class="meta">Robot arm design · In progress</p>
+    <p>Engineer Mk2 is a robot with a telescoping arm for reaching and handling objects. I’m designing the three-axis wrist at the tip of that arm. The arm brings the gripper within reach of an object, and the wrist sets the angle at which the gripper approaches it.</p>
+    <p>I placed the pitch joint between two roll joints so the gripper can tilt toward an object and still rotate about its own axis. When the wrist is straight, the two roll axes share a centerline. With all three actuators at the far end of the arm, I had to decide where I could remove weight while keeping the gripper steady under load.</p>
+    <figure style="margin: 1.5rem 0"><a href="img/mk1-wrist-studio.png"><img style="display:block;width:100%;height:auto" src="img/mk1-wrist-studio.png" alt="CAD render of the assembled Engineer Mk2 wrist"></a></figure>
+    <h2>Packaging the joints</h2>
+    <p>I recessed the pitch hub into a 2 mm pocket to bring the plates closer together. In the December 2 simulation, that flush joint saved about 21 g compared with a stand-off, but lost about 70% of its out-of-plane stiffness. I thickened the floor under the pocket from 3.35 to 4.35 mm. In a separate analysis of the end body, that change more than doubled its predicted bending stiffness.</p>
+    <p>Three geared actuators fit between 6061 aluminum plates. I laid out the joints in a shared SolidWorks master sketch so that moving an actuator also updates its mounting interfaces. The December 5 CAD assembly has a modeled mass of 749 g, excluding the gripper.</p>
+    <h2>Choosing where to remove material</h2>
+    <p>I compared plate cutouts under twisting, shear, and pulling loads. In the December 2 simulation, a lighter outer plate saved 4.6 g, about 17% of its mass, with a 3–7% reduction in stiffness across those cases. On the slotted plate, two round openings saved 1.2 g with no measurable stiffness loss in that analysis.</p>
+    <figure style="margin:1.5rem 0"><a href="img/mk1-wrist-six-views.jpg"><img style="display:block;width:100%;height:auto" src="img/mk1-wrist-six-views.jpg" alt="Six CAD views of the wrist assembly"></a><figcaption>Six views of the wrist. Select the drawing to inspect it at full resolution.</figcaption></figure>
+    <h2>Wrist motion</h2>
+    <video controls playsinline preload="metadata" style="width:100%;height:auto" aria-label="Engineer Mk2 wrist motion render" src="img/mk1-wrist-motion.mp4"></video>
+    <p><a href="img/mk1-wrist-motion.mp4">Open the motion render (MP4)</a></p>
+    <p>The next checks are joint clearance at the pitch stop and cable routing through the arm-side mount.</p>
+  </main>
+  </div>
+</body>
+</html>
