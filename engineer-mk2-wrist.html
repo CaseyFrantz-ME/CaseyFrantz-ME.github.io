@@ -1,57 +1,123 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Engineer Mk2 robotic wrist — Casey Frantz</title>
-  <meta name="description" content="Casey Frantz, mechanical engineering student at the University of Washington. Robotics and motors." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&display=swap" />
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#402477">
+  <title>Engineer Mk2 Wrist | Casey Frantz</title>
+  <meta name="description" content="I’m designing the wrist mechanism for our 2027 Engineer robot. The new fork supports the pitch axis on both sides. The gripper mounts directly to the last roll motor.">
+  <link rel="stylesheet" href="style.css">
+  <script src="portfolio.js" defer></script>
 </head>
-<body>
-  <div class="layout">
-  <nav class="sidebar">
-    <p class="name"><a href="index.html">Casey Frantz</a></p>
-    <p class="role">Mechanical engineering student, University of Washington</p>
-    <ul class="nav">
-      <li><a href="about.html">About</a></li>
-      <li class="section-label">Projects</li>
-      <li><a href="engineer-mk2-wrist.html" class="active" aria-current="page">Engineer Mk2 Wrist</a></li>
-      <li><a href="motor-test-chamber.html">Motor Test Chamber</a></li>
-      <li><a href="mr30-soldering.html">MR30 Soldering Machine</a></li>
-      <li><a href="tennis-buddy.html">Tennis Buddy</a></li>
-      <li><a href="fall-prevention-harness.html">Fall-Prevention Harness</a></li>
-      <li><a href="arc-robotics.html">Engineer Mk1</a></li>
-      <li><a href="frc-lead.html">FRC Mechanical Lead</a></li>
-      <li><a href="frc-mentor.html">FRC Design Mentor</a></li>
-      <li><a href="nerf-turret.html">Nerf Turret</a></li>
-      <li><a href="swerve-drive.html">Swerve Drive</a></li>
-      <li><a href="flashlight.html">Flashlight</a></li>
-      <li><a href="bldc-motor.html">BLDC Motor</a></li>
-      <li><a href="battlebot.html">Battlebot</a></li>
-    </ul>
-    <p class="pdf-link"><a href="casey-frantz-portfolio.pdf">Portfolio PDF &rarr;</a></p>
-  </nav>
-  <main class="content">
-    <a class="back" href="index.html">&larr; Portfolio</a>
-    <h1>Engineer Mk2 robotic wrist</h1>
-    <p class="meta">Robot arm design · In progress</p>
-    <p>Engineer Mk2 is a robot with a telescoping arm for reaching and handling objects. I’m designing the three-axis wrist at the tip of that arm. The arm brings the gripper within reach of an object, and the wrist sets the angle at which the gripper approaches it.</p>
-    <p>I placed the pitch joint between two roll joints so the gripper can tilt toward an object and still rotate about its own axis. When the wrist is straight, the two roll axes share a centerline. With all three actuators at the far end of the arm, I had to decide where I could remove weight while keeping the gripper steady under load.</p>
-    <figure style="margin: 1.5rem 0"><a href="img/mk1-wrist-studio.png"><img style="display:block;width:100%;height:auto" src="img/mk1-wrist-studio.png" alt="CAD render of the assembled Engineer Mk2 wrist"></a></figure>
-    <h2>Packaging the joints</h2>
-    <p>I recessed the pitch hub into a 2 mm pocket to bring the plates closer together. In the December 2 simulation, that flush joint saved about 21 g compared with a stand-off, but lost about 70% of its out-of-plane stiffness. I thickened the floor under the pocket from 3.35 to 4.35 mm. In a separate analysis of the end body, that change more than doubled its predicted bending stiffness.</p>
-    <p>Three geared actuators fit between 6061 aluminum plates. I laid out the joints in a shared SolidWorks master sketch so that moving an actuator also updates its mounting interfaces. The December 5 CAD assembly has a modeled mass of 749 g, excluding the gripper.</p>
-    <h2>Choosing where to remove material</h2>
-    <p>I compared plate cutouts under twisting, shear, and pulling loads. In the December 2 simulation, a lighter outer plate saved 4.6 g, about 17% of its mass, with a 3–7% reduction in stiffness across those cases. On the slotted plate, two round openings saved 1.2 g with no measurable stiffness loss in that analysis.</p>
-    <figure style="margin:1.5rem 0"><a href="img/mk1-wrist-six-views.jpg"><img style="display:block;width:100%;height:auto" src="img/mk1-wrist-six-views.jpg" alt="Six CAD views of the wrist assembly"></a><figcaption>Six views of the wrist. Select the drawing to inspect it at full resolution.</figcaption></figure>
-    <h2>Wrist motion</h2>
-    <video controls playsinline preload="metadata" style="width:100%;height:auto" aria-label="Engineer Mk2 wrist motion render" src="img/mk1-wrist-motion.mp4"></video>
-    <p><a href="img/mk1-wrist-motion.mp4">Open the motion render (MP4)</a></p>
-    <p>The next checks are joint clearance at the pitch stop and cable routing through the arm-side mount.</p>
+<body class="case engineer-mk2-wrist">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap topline">
+      <a class="brand" href="index.html" aria-label="Casey Frantz, portfolio home"><span class="small-name">Casey Frantz</span></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html#work">Projects</a>
+        <a href="about.html">About</a>
+        <a aria-label="Portfolio PDF" class="pdf-link" href="casey-frantz-portfolio.pdf" target="_blank" rel="noopener"><svg class="icon pdf-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 2.5h9.5L20 8v13.5H5zM14 3v5.5h5.5M8.5 13H16m-7.5 4H14"/></svg><span>Portfolio <span>PDF</span></span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <article>
+      <header class="story-heading">
+        <div><h1>Engineer Mk2 Wrist</h1><p class="context">Advanced Robotics at UW · In progress</p></div>
+        <p class="lead">I’m designing the wrist mechanism for our 2027 Engineer robot. The new fork supports the pitch axis on both sides. The gripper mounts directly to the last roll motor.</p>
+      </header>
+
+      <figure class="wrist-view">
+        <div class="views" role="group" aria-label="Assembly">
+          <button type="button" data-model="mechanism" aria-pressed="true">Wrist</button>
+          <button type="button" data-model="assembly" aria-pressed="false">With gripper</button>
+        </div>
+        <div class="orbit-art">
+          <div class="rotor" data-prefix="mechanism" role="slider" aria-label="Rotate wrist" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="352.5" aria-valuenow="0" aria-valuetext="0 degrees" tabindex="0">
+            <img src="img/wrist/mechanism-00.webp" width="1600" height="1152" alt="Wrist assembly in SolidWorks" draggable="false" fetchpriority="high">
+          </div>
+        </div>
+        <figcaption>
+          <span class="spin-label"><svg class="icon spin-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M7 16c-3.5-.8-5.5-2.2-5.5-4C1.5 9.2 6.2 7 12 7s10.5 2.2 10.5 5c0 2.7-4.1 4.7-9.7 5M16 13.5 12.5 17l3.5 3.5M12 3v8"/></svg>Drag to rotate</span>
+          <button type="button" class="home-angle">Reset view</button>
+        </figcaption>
+      </figure>
+      <section class="wrist-details">
+        <div class="copy">
+          <h2>Wrist Mechanism</h2>
+          <p>I used a master sketch in SolidWorks to lay out the motor locations, bolt circles and plate profiles. All of the fork plates reference the same sketch.</p>
+          <p>There are two SteadyWin GIM3505-36 motors, one for roll and one for pitch. The pitch motor drives one side of the fork. A bearing supports the opposite side. I mounted a DM-J3507 between the wrist and the gripper for the last roll axis.</p>
+        </div>
+        <figure class="plate drawing">
+          <a href="img/wrist/wrist-side.webp" class="enlarge" aria-label="Enlarge image — Side view of the pitch fork and gripper motor.">
+            <img src="img/wrist/wrist-side.webp" width="1200" height="660" alt="Side view of the pitch fork and gripper motor." loading="lazy">
+            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
+          </a>
+          <figcaption>Side view of the pitch fork and gripper motor.</figcaption>
+        </figure>
+        <figure class="plate drawing">
+          <a href="img/wrist/wrist-plan.webp" class="enlarge" aria-label="Enlarge image — Top view showing both sides of the fork.">
+            <img src="img/wrist/wrist-plan.webp" width="1200" height="660" alt="Top view showing both sides of the fork." loading="lazy">
+            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
+          </a>
+          <figcaption>Top view showing both sides of the fork.</figcaption>
+        </figure>
+      </section>
+      <section class="wrist-details">
+        <div class="copy">
+          <h2>Electronics</h2>
+          <p>I mounted the XT30 breakout board on standoffs at the back of the wrist. There are two IMUs on the wrist, with covers that follow the profile of the pitch joint.</p>
+        </div>
+        <figure class="plate drawing">
+          <a href="img/wrist/wrist-back.webp" class="enlarge" aria-label="Enlarge image — XT30 breakout board and rear mounting plate.">
+            <img src="img/wrist/wrist-back.webp" width="1200" height="660" alt="XT30 breakout board and rear mounting plate." loading="lazy">
+            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
+          </a>
+          <figcaption>XT30 breakout board and rear mounting plate.</figcaption>
+        </figure>
+        <figure class="plate drawing">
+          <a href="img/wrist/wrist-underside.webp" class="enlarge" aria-label="Enlarge image — IMU cover on the bearing side of the fork.">
+            <img src="img/wrist/wrist-underside.webp" width="1200" height="660" alt="IMU cover on the bearing side of the fork." loading="lazy">
+            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
+          </a>
+          <figcaption>IMU cover on the bearing side of the fork.</figcaption>
+        </figure>
+      </section>
+      <section class="wrist-final">
+        <h2>Full Assembly</h2>
+        <figure class="plate drawing">
+          <a href="img/wrist/gripper.webp" class="enlarge" aria-label="Enlarge image — My wrist mechanism with the team’s gripper mounted.">
+            <img src="img/wrist/gripper.webp" width="1600" height="885" alt="My wrist mechanism with the team’s gripper mounted." loading="lazy">
+            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
+          </a>
+          <figcaption>My wrist mechanism with the team’s gripper mounted.</figcaption>
+        </figure>
+      </section>
+
+    </article>
+    <nav class="turn-page" aria-label="More projects">
+      <a href="index.html#work"><svg class="icon index-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path stroke-width="2" d="M3 5h18M3 12h18M3 19h18"/></svg> All projects</a>
+      <a href="motor-test-chamber.html"><span>Next project</span><strong>Motor Life Test Chamber</strong></a>
+    </nav>
   </main>
-  </div>
+  <dialog class="lightbox" aria-label="Image viewer">
+    <div class="lightbox-bar">
+      <span class="image-count"></span>
+      <button class="dismiss" aria-label="Close viewer"><svg class="icon close-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    </div>
+    <figure><img alt=""><figcaption></figcaption></figure>
+    <div class="lightbox-controls"><button type="button" data-move="-1">Previous</button><a href="#" target="_blank" rel="noopener">Full resolution</a><button type="button" data-move="1">Next</button></div>
+  </dialog>
+  <footer>
+    <div class="wrap foot">
+      <div><a class="small-name" href="index.html">Casey Frantz</a><p>Mechanical Engineering · University of Washington</p></div>
+      <div class="contact">
+        <a href="mailto:cfrant@uw.edu"><svg class="icon email-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Email</a>
+        <a href="https://www.linkedin.com/in/cfrantz50/" target="_blank" rel="noopener"><svg class="icon linkedin-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path stroke-width="2" d="M7.6 10v7m0-10v.2M11.6 17v-7m0 3.2a2.7 2.7 0 0 1 5.4 0V17"/></svg>LinkedIn</a>
+      </div>
+      <a class="folio-link" href="casey-frantz-portfolio.pdf" target="_blank" rel="noopener"><svg class="icon pdf-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 2.5h9.5L20 8v13.5H5zM14 3v5.5h5.5M8.5 13H16m-7.5 4H14"/></svg> Portfolio PDF</a>
+    </div>
+  </footer>
 </body>
 </html>

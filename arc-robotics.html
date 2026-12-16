@@ -1,54 +1,187 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Engineer Mk1 — Casey Frantz</title>
-  <meta name="description" content="Casey Frantz, mechanical engineering student at the University of Washington. Robotics and motors." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&display=swap" />
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#402477">
+  <title>Engineer Mk1 | Casey Frantz</title>
+  <meta name="description" content="I designed and machined the 2-DOF wrist mechanism for our 20 lb cube placement robot. The wrist has continuous 360° roll via a slip ring and 180° of pitch.">
+  <link rel="stylesheet" href="style.css">
+  <script src="portfolio.js" defer></script>
 </head>
-<body>
-  <div class="layout">
-  <nav class="sidebar">
-    <p class="name"><a href="index.html">Casey Frantz</a></p>
-    <p class="role">Mechanical engineering student, University of Washington</p>
-    <ul class="nav">
-      <li><a href="about.html">About</a></li>
-      <li class="section-label">Projects</li>
-      <li><a href="engineer-mk2-wrist.html">Engineer Mk2 Wrist</a></li>
-      <li><a href="motor-test-chamber.html">Motor Test Chamber</a></li>
-      <li><a href="mr30-soldering.html">MR30 Soldering Machine</a></li>
-      <li><a href="tennis-buddy.html">Tennis Buddy</a></li>
-      <li><a href="fall-prevention-harness.html">Fall-Prevention Harness</a></li>
-      <li><a href="arc-robotics.html" class="active" aria-current="page">Engineer Mk1</a></li>
-      <li><a href="frc-lead.html">FRC Mechanical Lead</a></li>
-      <li><a href="frc-mentor.html">FRC Design Mentor</a></li>
-      <li><a href="nerf-turret.html">Nerf Turret</a></li>
-      <li><a href="swerve-drive.html">Swerve Drive</a></li>
-      <li><a href="flashlight.html">Flashlight</a></li>
-      <li><a href="bldc-motor.html">BLDC Motor</a></li>
-      <li><a href="battlebot.html">Battlebot</a></li>
-    </ul>
-    <p class="pdf-link"><a href="casey-frantz-portfolio.pdf">Portfolio PDF &rarr;</a></p>
-  </nav>
-  <main class="content">
-    <a class="back" href="index.html">&larr; Portfolio</a>
-    <h1>Engineer Mk1</h1>
-    <p class="meta">University of Washington · Advanced Robotics</p>
-    <p>I joined five other students to design and build a 20 lb robot, about 0.6 by 0.6 m, for a competition focused on precise cube placement. I designed the two-degree-of-freedom wrist. It rolls continuously through 360 degrees on a slip ring and pitches 180 degrees, so the end effector has a full hemisphere to work in. I iterated the gear train to reduce backlash and increase stiffness, added on-axis encoding for control, and built in hardstops and active cooling to protect the motor during stall testing.</p>
-    <p>The parts were mine end to end. I drew them to GD&amp;T, cut them on the waterjet, milled and tapped them against a fixture plate, pressed the bearings in on the lathe and mill, and assembled the wrist by hand. I topology-optimized the electronics mount in nTop. Beyond the wrist, the robot ran slip rings on the turret yaw and wrist roll for continuous rotation, three passive omni-wheels for odometry, and a suction end effector.</p>
-    <div class="gallery">
-      <figure><a href="img/arc-wrist.jpg" target="_blank" rel="noopener"><img src="img/arc-wrist.jpg" alt="CAD model of the two-axis wrist mechanism" loading="lazy"></a><figcaption>CAD model of the two-axis wrist mechanism</figcaption></figure>
-      <figure><a href="img/arc-electronics.jpg" target="_blank" rel="noopener"><img src="img/arc-electronics.jpg" alt="The assembled wrist with its electronics" loading="lazy"></a><figcaption>The assembled wrist with its electronics</figcaption></figure>
-      <figure><a href="img/arc-robot.jpg" target="_blank" rel="noopener"><img src="img/arc-robot.jpg" alt="The full competition robot" loading="lazy"></a><figcaption>The full competition robot</figcaption></figure>
-      <figure><a href="img/arc-plate.jpg" target="_blank" rel="noopener"><img src="img/arc-plate.jpg" alt="Holding a machined turret plate" loading="lazy"></a><figcaption>Holding a machined turret plate</figcaption></figure>
-      <figure><a href="img/arc-milling.jpg" target="_blank" rel="noopener"><img src="img/arc-milling.jpg" alt="Milling a part against a fixture plate" loading="lazy"></a><figcaption>Milling a part against a fixture plate</figcaption></figure>
-      <figure><a href="img/arc-waterjet.jpg" target="_blank" rel="noopener"><img src="img/arc-waterjet.jpg" alt="A waterjet-cut plate on the bench" loading="lazy"></a><figcaption>A waterjet-cut plate on the bench</figcaption></figure>
+<body class="case arc-robotics">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap topline">
+      <a class="brand" href="index.html" aria-label="Casey Frantz, portfolio home"><span class="small-name">Casey Frantz</span></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html#work">Projects</a>
+        <a href="about.html">About</a>
+        <a aria-label="Portfolio PDF" class="pdf-link" href="casey-frantz-portfolio.pdf" target="_blank" rel="noopener"><svg class="icon pdf-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 2.5h9.5L20 8v13.5H5zM14 3v5.5h5.5M8.5 13H16m-7.5 4H14"/></svg><span>Portfolio <span>PDF</span></span></a>
+      </nav>
     </div>
+  </header>
+  <main id="main" class="wrap">
+    <article>
+      <header class="story-heading">
+        <div><h1>Engineer Mk1</h1><p class="context">ARC Robotics Competition · Advanced Robotics at UW</p></div>
+        <p class="lead">As one of six team members, I contributed to the design and construction of a 0.6 × 0.6 m, 20 lb robot built for a competitive challenge requiring precise cube manipulation and placement.</p>
+      </header>
+      <div class="opening-pair robot-pair">
+        <figure class="plate linework">
+          <a href="img/arc-lines.webp" class="enlarge" aria-label="Enlarge image — The arm and rotating chassis in CAD.">
+            <img src="img/arc-lines.webp" width="332" height="393" alt="The arm and rotating chassis in CAD." loading="eager">
+            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
+          </a>
+          <figcaption>The arm and rotating chassis in CAD.</figcaption>
+        </figure>
+        <figure class="plate fit">
+          <a href="img/arc-complete.webp" class="enlarge" aria-label="Enlarge image — Engineer Mk1 on the bench at UW.">
+            <img src="img/arc-complete.webp" width="605" height="807" alt="Engineer Mk1 on the bench at UW." loading="eager">
+            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
+          </a>
+          <figcaption>Engineer Mk1 on the bench at UW.</figcaption>
+        </figure>
+      </div>
+
+      <section class="process" data-switcher>
+        <div class="work-heading">
+          <h2>My work</h2>
+          <div class="views" role="group" aria-label="Explore my work on Engineer Mk1">
+            <button type="button" data-target="design" aria-pressed="true">Design</button>
+            <button type="button" data-target="making" aria-pressed="false">Manufacturing</button>
+          </div>
+        </div>
+        <div id="design">
+                <section class="spread inside">
+        <div class="copy"><h2>2-DOF Wrist Mechanism</h2><p>My main contribution was the wrist mechanism. I integrated a slip ring for continuous 360° roll. With 180° of pitch, the suction cup had a hemispherical workspace.</p><p>I went through several iterations on the gearing to minimize backlash and increase stiffness. Both axes have on-axis encoding. I also added hard stops for testing and active cooling for stall conditions.</p></div>
+        <div class="plates">
+          <figure class="plate contain">
+          <a href="img/arc-wrist.jpg" class="enlarge" aria-label="Enlarge image — Two-axis wrist and gear train.">
+            <img src="img/arc-wrist.jpg" width="375" height="255" alt="Two-axis wrist and gear train." loading="lazy">
+            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
+          </a>
+          <figcaption>Two-axis wrist and gear train.</figcaption>
+        </figure>
+        <figure class="plate contain">
+          <a href="img/arc-stop.webp" class="enlarge" aria-label="Enlarge image — Pitch hard stops in CAD.">
+            <img src="img/arc-stop.webp" width="296" height="256" alt="Pitch hard stops in CAD." loading="lazy">
+            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
+          </a>
+          <figcaption>Pitch hard stops in CAD.</figcaption>
+        </figure>
+        </div>
+      </section>
+
+                <section class="spread inside stack">
+        <div class="copy"><h2>Electronics Mount</h2><p>I topology optimized the electronics mount in nTop. The full wrist assembly mounts to the end of the cascading arm, which has about 1 m of reach.</p></div>
+        <div class="plates">
+          <figure class="plate ">
+          <a href="img/wrist-built.webp" class="enlarge" aria-label="Enlarge image — My wrist assembly installed on the arm.">
+            <img src="img/wrist-built.webp" width="1200" height="676" alt="My wrist assembly installed on the arm." loading="lazy">
+            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
+          </a>
+          <figcaption>My wrist assembly installed on the arm.</figcaption>
+        </figure>
+        <figure class="plate ">
+          <a href="img/arc-electronics.jpg" class="enlarge" aria-label="Enlarge image — Electronics and covers on the finished assembly.">
+            <img src="img/arc-electronics.jpg" width="659" height="280" alt="Electronics and covers on the finished assembly." loading="lazy">
+            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
+          </a>
+          <figcaption>Electronics and covers on the finished assembly.</figcaption>
+        </figure>
+        </div>
+      </section>
+
+        </div>
+        <div id="making" hidden>
+                <section class="spread inside">
+        <div class="copy"><h2>Chassis Midplate</h2><p>I dimensioned the parts using GD&amp;T and cut the plate profiles on a waterjet. I milled and tapped them against a fixture plate so the holes would line up in assembly.</p></div>
+        <div class="plates">
+          <figure class="plate contain">
+          <a href="img/arc-drawing.webp" class="enlarge" aria-label="Enlarge image — Chassis midplate drawing.">
+            <img src="img/arc-drawing.webp" width="388" height="283" alt="Chassis midplate drawing." loading="lazy">
+            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
+          </a>
+          <figcaption>Chassis midplate drawing.</figcaption>
+        </figure>
+        <figure class="plate tall">
+          <a href="img/arc-waterjet.jpg" class="enlarge" aria-label="Enlarge image — Plate after waterjet cutting.">
+            <img src="img/arc-waterjet.jpg" width="381" height="676" alt="Plate after waterjet cutting." loading="lazy">
+            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
+          </a>
+          <figcaption>Plate after waterjet cutting.</figcaption>
+        </figure>
+        <figure class="plate tall">
+          <a href="img/arc-milling.jpg" class="enlarge" aria-label="Enlarge image — Machining the plate in a fixture.">
+            <img src="img/arc-milling.jpg" width="381" height="676" alt="Machining the plate in a fixture." loading="lazy">
+            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
+          </a>
+          <figcaption>Machining the plate in a fixture.</figcaption>
+        </figure>
+        <figure class="plate ">
+          <a href="img/arc-chassis.webp" class="enlarge" aria-label="Enlarge image — The midplate on the assembled chassis.">
+            <img src="img/arc-chassis.webp" width="800" height="451" alt="The midplate on the assembled chassis." loading="lazy">
+            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
+          </a>
+          <figcaption>The midplate on the assembled chassis.</figcaption>
+        </figure>
+        </div>
+      </section>
+
+                <section class="spread inside">
+        <div class="copy"><h2>Wrist Tube and Bearing Plates</h2><p>I machined the wrist tube on the lathe and mill, pressed in the bearings, then assembled the wrist by hand.</p></div>
+        <div class="plates">
+          <figure class="plate tall">
+          <a href="img/arc-lathe.webp" class="enlarge" aria-label="Enlarge image — Turning the wrist tube on the lathe.">
+            <img src="img/arc-lathe.webp" width="381" height="676" alt="Turning the wrist tube on the lathe." loading="lazy">
+            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
+          </a>
+          <figcaption>Turning the wrist tube on the lathe.</figcaption>
+        </figure>
+        <figure class="plate tall">
+          <a href="img/arc-plate.jpg" class="enlarge" aria-label="Enlarge image — The finished bearing plate.">
+            <img src="img/arc-plate.jpg" width="381" height="676" alt="The finished bearing plate." loading="lazy">
+            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
+          </a>
+          <figcaption>The finished bearing plate.</figcaption>
+        </figure>
+        <figure class="plate tall">
+          <a href="img/arc-robot.jpg" class="enlarge" aria-label="Enlarge image — The robot during integration.">
+            <img src="img/arc-robot.jpg" width="508" height="901" alt="The robot during integration." loading="lazy">
+            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
+          </a>
+          <figcaption>The robot during integration.</figcaption>
+        </figure>
+        </div>
+      </section>
+
+        </div>
+      </section>
+
+    </article>
+    <nav class="turn-page" aria-label="More projects">
+      <a href="index.html#work"><svg class="icon index-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path stroke-width="2" d="M3 5h18M3 12h18M3 19h18"/></svg> All projects</a>
+      <a href="tennis-buddy.html"><span>Next project</span><strong>Tennis Buddy</strong></a>
+    </nav>
   </main>
-  </div>
+  <dialog class="lightbox" aria-label="Image viewer">
+    <div class="lightbox-bar">
+      <span class="image-count"></span>
+      <button class="dismiss" aria-label="Close viewer"><svg class="icon close-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    </div>
+    <figure><img alt=""><figcaption></figcaption></figure>
+    <div class="lightbox-controls"><button type="button" data-move="-1">Previous</button><a href="#" target="_blank" rel="noopener">Full resolution</a><button type="button" data-move="1">Next</button></div>
+  </dialog>
+  <footer>
+    <div class="wrap foot">
+      <div><a class="small-name" href="index.html">Casey Frantz</a><p>Mechanical Engineering · University of Washington</p></div>
+      <div class="contact">
+        <a href="mailto:cfrant@uw.edu"><svg class="icon email-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Email</a>
+        <a href="https://www.linkedin.com/in/cfrantz50/" target="_blank" rel="noopener"><svg class="icon linkedin-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path stroke-width="2" d="M7.6 10v7m0-10v.2M11.6 17v-7m0 3.2a2.7 2.7 0 0 1 5.4 0V17"/></svg>LinkedIn</a>
+      </div>
+      <a class="folio-link" href="casey-frantz-portfolio.pdf" target="_blank" rel="noopener"><svg class="icon pdf-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 2.5h9.5L20 8v13.5H5zM14 3v5.5h5.5M8.5 13H16m-7.5 4H14"/></svg> Portfolio PDF</a>
+    </div>
+  </footer>
 </body>
 </html>

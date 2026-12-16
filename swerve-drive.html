@@ -1,50 +1,89 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Swerve Drive Module — Casey Frantz</title>
-  <meta name="description" content="Casey Frantz, mechanical engineering student at the University of Washington. Robotics and motors." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&display=swap" />
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#402477">
+  <title>Swerve Drive | Casey Frantz</title>
+  <meta name="description" content="I designed and modeled a swerve drive assembly based on West Coast Products’ Swerve X module. The final assembly included 43 unique parts with zero interferences.">
+  <link rel="stylesheet" href="style.css">
+  <script src="portfolio.js" defer></script>
 </head>
-<body>
-  <div class="layout">
-  <nav class="sidebar">
-    <p class="name"><a href="index.html">Casey Frantz</a></p>
-    <p class="role">Mechanical engineering student, University of Washington</p>
-    <ul class="nav">
-      <li><a href="about.html">About</a></li>
-      <li class="section-label">Projects</li>
-      <li><a href="engineer-mk2-wrist.html">Engineer Mk2 Wrist</a></li>
-      <li><a href="motor-test-chamber.html">Motor Test Chamber</a></li>
-      <li><a href="mr30-soldering.html">MR30 Soldering Machine</a></li>
-      <li><a href="tennis-buddy.html">Tennis Buddy</a></li>
-      <li><a href="fall-prevention-harness.html">Fall-Prevention Harness</a></li>
-      <li><a href="arc-robotics.html">Engineer Mk1</a></li>
-      <li><a href="frc-lead.html">FRC Mechanical Lead</a></li>
-      <li><a href="frc-mentor.html">FRC Design Mentor</a></li>
-      <li><a href="nerf-turret.html">Nerf Turret</a></li>
-      <li><a href="swerve-drive.html" class="active" aria-current="page">Swerve Drive</a></li>
-      <li><a href="flashlight.html">Flashlight</a></li>
-      <li><a href="bldc-motor.html">BLDC Motor</a></li>
-      <li><a href="battlebot.html">Battlebot</a></li>
-    </ul>
-    <p class="pdf-link"><a href="casey-frantz-portfolio.pdf">Portfolio PDF &rarr;</a></p>
-  </nav>
-  <main class="content">
-    <a class="back" href="index.html">&larr; Portfolio</a>
-    <h1>Swerve Drive Module</h1>
-    <p class="meta">Personal design project</p>
-    <p>I modeled a manufacturable swerve drive module based on West Coast Products' Swerve X as a personal design project. The CAD assembly has 43 unique parts with zero interferences and correct motion through every degree of freedom. I used SolidWorks surfacing, sheet metal, and weldments, checked interfaces and clearances for fabrication, and made an exploded animation to show how it moves and fits together.</p>
-    <div class="gallery">
-      <figure><a href="img/swerve-modules.jpg" target="_blank" rel="noopener"><img src="img/swerve-modules.jpg" alt="Four modules mounted on a chassis" loading="lazy"></a><figcaption>Four modules mounted on a chassis</figcaption></figure>
-      <figure><a href="img/swerve-a.jpg" target="_blank" rel="noopener"><img src="img/swerve-a.jpg" alt="A single swerve module, rendered" loading="lazy"></a><figcaption>A single swerve module, rendered</figcaption></figure>
-      <figure><a href="img/swerve-b.jpg" target="_blank" rel="noopener"><img src="img/swerve-b.jpg" alt="The module from another angle" loading="lazy"></a><figcaption>The module from another angle</figcaption></figure>
+<body class="case swerve-drive">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap topline">
+      <a class="brand" href="index.html" aria-label="Casey Frantz, portfolio home"><span class="small-name">Casey Frantz</span></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html#work">Projects</a>
+        <a href="about.html">About</a>
+        <a aria-label="Portfolio PDF" class="pdf-link" href="casey-frantz-portfolio.pdf" target="_blank" rel="noopener"><svg class="icon pdf-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 2.5h9.5L20 8v13.5H5zM14 3v5.5h5.5M8.5 13H16m-7.5 4H14"/></svg><span>Portfolio <span>PDF</span></span></a>
+      </nav>
     </div>
+  </header>
+  <main id="main" class="wrap">
+    <article>
+      <header class="story-heading">
+        <div><h1>Swerve Drive</h1><p class="context">Personal Design Project</p></div>
+        <p class="lead">I designed and modeled a fully functional, manufacturable swerve drive assembly based on West Coast Products’ Swerve X module.</p>
+      </header>
+
+      <section class="swerve-views" data-switcher>
+        <div class="views" role="group" aria-label="Swerve drive views">
+          <button type="button" data-target="assembled" aria-pressed="true">Assembled</button>
+          <button type="button" data-target="exploded" aria-pressed="false">Exploded</button>
+        </div>
+        <div id="assembled"><figure class="plate single-module">
+          <a href="img/swerve-single.webp" class="enlarge" aria-label="Enlarge image — One wheel module with both motors installed.">
+            <img src="img/swerve-single.webp" width="891" height="413" alt="One wheel module with both motors installed." loading="eager"><svg class="callouts" viewBox="0 0 360 413" aria-hidden="true"><path d="M150 73 L60 99 H14"/><circle cx="150" cy="73" r="3"/><text x="14" y="90" text-anchor="start">Motors</text><path d="M220 190 L282 175 H346"/><circle cx="220" cy="190" r="3"/><text x="346" y="166" text-anchor="end">Drivetrain</text><path d="M160 286 L60 302 H14"/><circle cx="160" cy="286" r="3"/><text x="14" y="293" text-anchor="start">Wheel</text></svg>
+            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
+          </a>
+          <figcaption>One wheel module with both motors installed.</figcaption>
+        </figure></div>
+        <div id="exploded" hidden><figure class="plate exploded-module">
+          <a href="img/swerve-exploded.webp" class="enlarge" aria-label="Enlarge image — Separated motors, gears, plates and wheel.">
+            <img src="img/swerve-exploded.webp" width="989" height="459" alt="Separated motors, gears, plates and wheel." loading="lazy"><svg class="callouts" viewBox="0 0 360 459" aria-hidden="true"><path d="M160 68 L60 88 H14"/><circle cx="160" cy="68" r="3"/><text x="14" y="79" text-anchor="start">Motors</text><path d="M205 159 L282 115 H346"/><circle cx="205" cy="159" r="3"/><text x="346" y="106" text-anchor="end">Gears</text><path d="M171 181 L60 198 H14"/><circle cx="171" cy="181" r="3"/><text x="14" y="189" text-anchor="start">Plate</text><path d="M216 275 L282 250 H346"/><circle cx="216" cy="275" r="3"/><text x="346" y="241" text-anchor="end">Drive gear</text><path d="M152 369 L60 388 H14"/><circle cx="152" cy="369" r="3"/><text x="14" y="379" text-anchor="start">Wheel</text></svg>
+            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
+          </a>
+          <figcaption>Separated motors, gears, plates and wheel.</figcaption>
+        </figure></div>
+      </section>
+      <section class="spread ">
+        <div class="copy"><h2>Design Process</h2><p>I modeled the assembly in SolidWorks using wraps, sheet metal, weldments and surface modeling. I analyzed component interfaces, refined clearances and developed an exploded animation to illustrate motion and assembly.</p><h3>Results</h3><p>The final assembly included 43 unique parts with zero interferences. I checked the steering and drive motion through all degrees of freedom.</p></div>
+        <div class="plates">
+          <figure class="plate contain">
+          <a href="img/swerve-chassis.webp" class="enlarge" aria-label="Enlarge image — Four modules mounted on the chassis in CAD.">
+            <img src="img/swerve-chassis.webp" width="520" height="241" alt="Four modules mounted on the chassis in CAD." loading="lazy">
+            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
+          </a>
+          <figcaption>Four modules mounted on the chassis in CAD.</figcaption>
+        </figure>
+        </div>
+      </section>
+
+    </article>
+    <nav class="turn-page" aria-label="More projects">
+      <a href="index.html#work"><svg class="icon index-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path stroke-width="2" d="M3 5h18M3 12h18M3 19h18"/></svg> All projects</a>
+      <a href="bldc-motor.html"><span>Next project</span><strong>BLDC Motor</strong></a>
+    </nav>
   </main>
-  </div>
+  <dialog class="lightbox" aria-label="Image viewer">
+    <div class="lightbox-bar">
+      <span class="image-count"></span>
+      <button class="dismiss" aria-label="Close viewer"><svg class="icon close-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    </div>
+    <figure><img alt=""><figcaption></figcaption></figure>
+    <div class="lightbox-controls"><button type="button" data-move="-1">Previous</button><a href="#" target="_blank" rel="noopener">Full resolution</a><button type="button" data-move="1">Next</button></div>
+  </dialog>
+  <footer>
+    <div class="wrap foot">
+      <div><a class="small-name" href="index.html">Casey Frantz</a><p>Mechanical Engineering · University of Washington</p></div>
+      <div class="contact">
+        <a href="mailto:cfrant@uw.edu"><svg class="icon email-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Email</a>
+        <a href="https://www.linkedin.com/in/cfrantz50/" target="_blank" rel="noopener"><svg class="icon linkedin-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path stroke-width="2" d="M7.6 10v7m0-10v.2M11.6 17v-7m0 3.2a2.7 2.7 0 0 1 5.4 0V17"/></svg>LinkedIn</a>
+      </div>
+      <a class="folio-link" href="casey-frantz-portfolio.pdf" target="_blank" rel="noopener"><svg class="icon pdf-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 2.5h9.5L20 8v13.5H5zM14 3v5.5h5.5M8.5 13H16m-7.5 4H14"/></svg> Portfolio PDF</a>
+    </div>
+  </footer>
 </body>
 </html>

@@ -2,152 +2,233 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Casey Frantz · Mechanical engineering portfolio</title>
-  <style>
-    @font-face {
-      font-family: Archivo;
-      src: url("fonts/archivo-400-800.woff2") format("woff2");
-      font-weight: 400 800;
-      font-display: swap;
-    }
-    * { box-sizing: border-box; }
-    html { color-scheme: light; }
-    body {
-      margin: 0;
-      color: #222c34;
-      background: #fff;
-      font: 16px/1.55 Archivo, Arial, sans-serif;
-    }
-    .page { max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 68px) 36px; }
-    header { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: 22px; padding: 43px 0 32px; }
-    h1, h2, h3, p, figure { margin: 0; }
-    h1 { font-size: clamp(30px, 3vw, 40px); line-height: 1.12; letter-spacing: -.035em; font-weight: 580; }
-    .roles { margin-top: 7px; color: #4c5b65; }
-    .roles span { display: inline-block; }
-    .intro { margin-top: 17px; max-width: 72ch; color: #36444e; }
-    nav { display: flex; gap: 25px; }
-    a, summary { color: #365771; text-decoration-thickness: 1px; text-underline-offset: 4px; }
-    a:hover, summary:hover { color: #173d59; text-decoration: underline; }
-    a:focus-visible, summary:focus-visible { outline: 2px solid #365771; outline-offset: 5px; }
-    nav a { font-size: 15px; }
-    main { border-top: 1px solid #bac4ca; }
-    h2 { font-size: 21px; line-height: 1.25; font-weight: 570; letter-spacing: -.018em; padding: 27px 0 17px; }
-    article {
-      display: grid;
-      grid-template-columns: minmax(270px, 0.86fr) minmax(0, 1.25fr);
-      column-gap: clamp(26px, 5vw, 66px);
-      align-items: center;
-      padding: 23px 0 22px;
-      border-top: 1px solid #dce1e4;
-    }
-    h3 { font-size: clamp(21px, 2vw, 25px); line-height: 1.19; letter-spacing: -.025em; font-weight: 560; }
-    .summary { margin-top: 9px; color: #47545e; max-width: 49ch; }
-    .range { white-space: nowrap; }
-    .project-link { display: inline-block; margin-top: 11px; font-size: 14px; }
-    .images { display: grid; grid-template-columns: .92fr 1.2fr; gap: 12px; }
-    figure { min-width: 0; }
-    figure img {
-      width: 100%; height: clamp(136px, 11vw, 155px); display: block;
-      object-fit: cover; border: 1px solid #dce1e4; border-radius: 2px;
-    }
-    .cad img { object-fit: contain; background: white; }
-    .machining img { object-position: 50% 53%; }
-    figcaption { margin-top: 6px; color: #52606b; font-size: 13px; line-height: 1.35; }
-    details { border-top: 1px solid #bac4ca; padding-top: 17px; }
-    summary { cursor: pointer; width: fit-content; font-size: 15px; }
-    ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px 22px; padding: 2px 0 0; list-style: none; }
-    ::selection { background: #dce7ee; color: #1e303c; }
-    @media (max-width: 720px) {
-      header { grid-template-columns: 1fr; gap: 13px; padding: 25px 0 21px; }
-      .roles { font-size: 15px; line-height: 1.45; }
-      .intro { margin-top: 13px; }
-      nav { gap: 19px; }
-      nav a { font-size: 14px; padding-block: 2px; }
-      h2 { padding: 19px 0 12px; font-size: 19px; }
-      article { grid-template-columns: 1fr; padding: 20px 0; row-gap: 14px; }
-      .summary { margin-top: 6px; }
-      .project-link { margin-top: 6px; }
-      .images { gap: 8px; }
-      figure img { height: clamp(104px, 28vw, 172px); }
-      figcaption { font-size: 12px; }
-    }
-  </style>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#402477">
+  <title>Casey Frantz | Mechanical engineering portfolio</title>
+  <meta name="description" content="Mechanical engineering at the University of Washington. A portfolio of my work in robotics, manufacturing and motor testing.">
+  <link rel="stylesheet" href="style.css">
+  <script src="portfolio.js" defer></script>
 </head>
-<body>
-  <div class="page">
-    <header>
-      <div>
-        <h1>Casey Frantz</h1>
-        <p class="roles"><span>Engineering Intern @ Westmag |</span> <span>AMP Hardware Hackathons @ UW |</span> <span>Mechanical @ ARUW</span></p>
-        <p class="intro">I got my start in FIRST Robotics, and I still enjoy taking a mechanism from CAD to the machine shop and seeing how it performs. My work ranges from improving motor test equipment to building a tennis robot with my team in a 24-hour hackathon at UW.</p>
-      </div>
-      <nav aria-label="Portfolio">
+<body class="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap topline">
+      <a class="brand" href="index.html" aria-label="Casey Frantz, portfolio home"><img src="img/uw.webp" width="405" height="273" alt="" loading="eager"><span>Mechanical Engineering<span>Class of 2027</span></span></a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Projects</a>
         <a href="about.html">About</a>
-        <a href="casey-frantz-portfolio.pdf">Portfolio PDF</a>
+        <a aria-label="Portfolio PDF" class="pdf-link" href="casey-frantz-portfolio.pdf" target="_blank" rel="noopener"><svg class="icon pdf-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 2.5h9.5L20 8v13.5H5zM14 3v5.5h5.5M8.5 13H16m-7.5 4H14"/></svg><span>Portfolio <span>PDF</span></span></a>
       </nav>
-    </header>
-    <main>
-      <h2>Selected projects</h2>
-      <article>
-        <div>
-          <h3>MR30 soldering machine</h3>
-          <p class="summary">I designed and built fixtures for soldering wire harnesses. The rebuilt machine reduced scrap from over 70% to <span class="range">10–20%</span> and produced one harness every 12 seconds.</p>
-          <a class="project-link" href="mr30-soldering.html" aria-label="View MR30 soldering machine project">View project</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="cover" aria-label="Introduction">
+      <div class="wrap cover-layout">
+        <div class="identity">
+          <h1>Casey<br> Frantz</h1>
+          <p>Future mechanical engineer studying at the University of Washington.</p>
+          <div class="contact">
+        <a href="mailto:cfrant@uw.edu"><svg class="icon email-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Email</a>
+        <a href="https://www.linkedin.com/in/cfrantz50/" target="_blank" rel="noopener"><svg class="icon linkedin-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path stroke-width="2" d="M7.6 10v7m0-10v.2M11.6 17v-7m0 3.2a2.7 2.7 0 0 1 5.4 0V17"/></svg>LinkedIn</a>
+      </div>
         </div>
-        <div class="images">
-          <figure class="cad"><img src="img/soldering-cad.jpg" alt="CAD assembly of the fixture and its actuators"><figcaption>Fixture and actuator layout</figcaption></figure>
-          <figure><img src="img/soldering-fixture.jpg" alt="Close-up of the soldering needles above the connector"><figcaption>Connector fixture on the machine</figcaption></figure>
+        <figure class="turntable">
+          <div class="orbit-art">
+            <div class="dial-plot" aria-hidden="true">
+              <svg viewBox="0 0 400 400" fill="none" stroke="currentColor">
+                <circle cx="200" cy="200" r="187" stroke-width=".7"/>
+                <circle cx="200" cy="200" r="181" stroke-dasharray="1 6.108" stroke-width="4"/>
+                <path d="M200 0v26m0 348v26M0 200h26m348 0h26" stroke-width="1.2"/>
+                <g class="bearing"><circle cx="200" cy="13" r="4" fill="#f6d497" stroke="none"/></g>
+              </svg>
+            </div>
+            <div class="rotor" role="slider" aria-orientation="horizontal" aria-label="Rotate Engineer Mk2 Wrist" aria-valuemin="0" aria-valuemax="352.5" aria-valuenow="0" aria-valuetext="0 degrees" tabindex="0">
+              <img src="img/wrist/turn-00.webp" alt="2027 Engineer wrist with the two-sided pitch fork, roll motor and connector board" width="1600" height="1152" draggable="false" fetchpriority="high">
+            </div>
+          </div>
+          <figcaption>
+            <a href="engineer-mk2-wrist.html">Engineer Mk2 Wrist</a>
+            <span class="spin-label"><svg class="icon spin-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M7 16c-3.5-.8-5.5-2.2-5.5-4C1.5 9.2 6.2 7 12 7s10.5 2.2 10.5 5c0 2.7-4.1 4.7-9.7 5M16 13.5 12.5 17l3.5 3.5M12 3v8"/></svg>Drag to rotate</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="wrap work" id="work">
+      <div class="work-heading">
+        <h2>Projects</h2>
+        <div class="views" role="group" aria-label="Project layout">
+          <button type="button" data-layout="gallery" aria-pressed="true"><svg class="icon gallery-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><g stroke="none" fill="currentColor"><path d="M2 2h8v8H2zm12 0h8v8h-8zM2 14h8v8H2zm12 0h8v8h-8z"/></g></svg>Gallery</button>
+          <button type="button" data-layout="index" aria-pressed="false"><svg class="icon index-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path stroke-width="2" d="M3 5h18M3 12h18M3 19h18"/></svg>Index</button>
+        </div>
+      </div>
+      <div id="selected">
+        <div class="feature-pair">
+          <a class="feature" href="engineer-mk2-wrist.html">
+        <div class="feature-image wrist"><img src="img/wrist/gripper.webp" width="1600" height="885" alt="" loading="eager"></div>
+        <div class="feature-caption">
+          <h3>Engineer Mk2 Wrist</h3>
+          <p class="context">Advanced Robotics at UW · In progress</p>
+          <p>I’m designing the wrist mechanism for our 2027 Engineer robot. The new fork supports the pitch axis on both sides. The gripper mounts directly to the last roll motor.</p>
+        </div>
+      </a>
+          <a class="feature" href="motor-test-chamber.html">
+        <div class="feature-image chamber-pair"><img src="img/chamber-cad.jpg" width="371" height="518" alt="Motor life test chamber in CAD" loading="eager"><img src="img/chamber-build.jpg" width="451" height="800" alt="Completed chamber" loading="eager"></div>
+        <div class="feature-caption">
+          <h3>Motor Life Test Chamber</h3>
+          <p class="context">Internship</p>
+          <p>I designed the cooling manifolds directly into the motors’ 3D printed mounts. Routing the air through the mount itself put cooling right at the motor and cut the time to cool in half.</p>
+        </div>
+      </a>
+        </div>
+              <article class="mk1-feature">
+        <div class="mk1-text">
+          <h3><a href="arc-robotics.html">Engineer Mk1</a></h3>
+          <p class="context">Advanced Robotics at UW</p>
+          <p>I designed and machined the 2-DOF wrist mechanism for our 20 lb cube placement robot. The wrist has continuous 360° roll via a slip ring and 180° of pitch.</p>
+          <a class="case-link" href="arc-robotics.html">Design and Manufacturing</a>
+        </div>
+        <div class="mk1-gallery" data-switcher>
+          <div class="views" role="group" aria-label="Engineer Mk1 photos">
+            <button type="button" aria-pressed="true" data-target="design-photo">Design</button>
+            <button type="button" aria-pressed="false" data-target="shop-photo">Manufacturing</button>
+          </div>
+          <div class="visual-pair" id="design-photo">
+            <img src="img/arc-lines.webp" width="332" height="393" alt="Line drawing of the complete Engineer Mk1 robot" loading="lazy">
+            <img src="img/arc-complete.webp" width="605" height="807" alt="Assembled robot on the bench" loading="lazy">
+          </div>
+          <div class="visual-pair" id="shop-photo" hidden>
+            <img src="img/arc-milling.jpg" width="381" height="676" alt="Machining a plate on the mill" loading="lazy">
+            <img src="img/arc-bearing.webp" width="381" height="676" alt="Casey with the finished bearing plate" loading="lazy">
+          </div>
         </div>
       </article>
-      <article>
-        <div>
-          <h3>Motor life test chamber</h3>
-          <p class="summary">I added cooling channels to the motor mounts and reorganized the bench around the operator’s test sequence. Cycle time fell from ten minutes to four.</p>
-          <a class="project-link" href="motor-test-chamber.html" aria-label="View motor life test chamber project">View project</a>
+        <div class="feature-pair second-pair">
+          <a class="feature" href="tennis-buddy.html">
+        <div class="feature-image tennis"><img src="img/tennis-build.jpg" width="1200" height="676" alt="" loading="lazy"></div>
+        <div class="feature-caption">
+          <h3>Tennis Buddy</h3>
+          <p class="context">24 Hour Hardware Hackathon</p>
+          <p>Tennis Buddy is an autonomous-capable robot that acts as a tennis training partner, firing consistent volleys with adjustable spin. We designed and built all of it in 24 hours, including machining the polycarbonate plates.</p>
         </div>
-        <div class="images">
-          <figure class="cad"><img src="img/chamber-cooling.jpg" alt="Cross section of an air channel through a motor mount"><figcaption>Motor mount cooling channel</figcaption></figure>
-          <figure><img src="img/chamber-after.jpg" alt="Reorganized motor test bench with monitors and jigs"><figcaption>Operator test bench</figcaption></figure>
+      </a>
+          <a class="feature" href="fall-prevention-harness.html">
+        <div class="feature-image cad"><img src="img/harness-room.jpg" width="514" height="396" alt="" loading="lazy"></div>
+        <div class="feature-caption">
+          <h3>Elderly Harness</h3>
+          <p class="context">ASME · 6 Hour CADathon · 1st place</p>
+          <p>In a team of two, we set out to create a CAD project under the theme of “Wearable Technology.” Our project was a robotic harness designed to detect a fall from a sudden change in torque.</p>
         </div>
-      </article>
-      <article>
-        <div>
-          <h3>Engineer Mk1 two-axis wrist</h3>
-          <p class="summary">I designed, machined, and assembled the wrist for our competition robot. A slip ring allows continuous roll, and the pitch axis travels through 180°.</p>
-          <a class="project-link" href="arc-robotics.html" aria-label="View Engineer Mk1 wrist project">View project</a>
+      </a>
         </div>
-        <div class="images">
-          <figure class="cad"><img src="img/arc-wrist.jpg" alt="CAD assembly of the two-axis wrist and gear train"><figcaption>Two-axis wrist assembly</figcaption></figure>
-          <figure class="machining"><img src="img/arc-milling.jpg" alt="Part held on a fixture plate in the mill"><figcaption>Machining on a fixture plate</figcaption></figure>
+      </div>
+      <div class="indexed" id="archive">
+        <h3 class="more-heading">More projects</h3>
+        <div class="filter-row" hidden>
+          <label for="subject">Discipline</label>
+          <select id="subject">
+            <option value="all">All projects</option>
+            <option>Robotics</option><option>Testing</option><option>Design</option>
+          </select>
+          <span class="filter-count" aria-live="polite"></span>
         </div>
-      </article>
-      <article>
-        <div>
-          <h3>Engineer Mk2 robotic wrist</h3>
-          <p class="summary">I’m designing a three-axis wrist for a telescoping robot arm. The roll–pitch–roll assembly weighs 749 g in CAD, excluding the gripper. I used simulation to compare how much stiffness different plate cutouts cost in exchange for weight savings.</p>
-          <a class="project-link" href="engineer-mk2-wrist.html" aria-label="View Engineer Mk2 robotic wrist project">View project</a>
-        </div>
-        <div class="images">
-          <figure class="cad"><img src="img/mk1-wrist-studio.png" alt="Rendered three-axis wrist"><figcaption>Wrist assembly in CAD</figcaption></figure>
-          <figure class="cad"><img src="img/mk1-wrist-six-views.jpg" alt="Six views of the assembly"><figcaption>Assembly views</figcaption></figure>
-        </div>
-      </article>
-      <details>
-        <summary>More projects (9)</summary>
-        <ul>
-          <li><a href="tennis-buddy.html">Tennis Buddy</a></li>
-          <li><a href="fall-prevention-harness.html">Fall-prevention harness concept</a></li>
-          <li><a href="frc-lead.html">FRC mechanical lead</a></li>
-          <li><a href="frc-mentor.html">FRC design mentor</a></li>
-          <li><a href="nerf-turret.html">Nerf turret</a></li>
-          <li><a href="swerve-drive.html">Swerve drive</a></li>
-          <li><a href="flashlight.html">Flashlight</a></li>
-          <li><a href="bldc-motor.html">BLDC motor</a></li>
-          <li><a href="battlebot.html">Battlebot</a></li>
-        </ul>
-      </details>
-    </main>
-  </div>
+        <ul class="records">
+        <li data-category="Robotics">
+          <a class="record" href="engineer-mk2-wrist.html">
+            <div class="thumb wrist"><img src="img/wrist/gripper.webp" width="1600" height="885" alt="" loading="lazy"></div><span class="record-name">Engineer Mk2 Wrist</span>
+            <span class="record-context">Advanced Robotics at UW · In progress</span>
+            <span class="compact-context">ARUW · In progress</span>
+          </a>
+        </li>
+        <li data-category="Testing">
+          <a class="record" href="motor-test-chamber.html">
+            <div class="thumb chamber"><img src="img/chamber-cad.jpg" width="371" height="518" alt="" loading="lazy"><img src="img/chamber-build.jpg" width="451" height="800" alt="" loading="lazy"></div><span class="record-name"><span class="full-title">Motor Life Test Chamber</span><span class="brief-title">Motor Life Tester</span></span>
+            <span class="record-context">Internship</span>
+            <span class="compact-context">Internship</span>
+          </a>
+        </li>
+        <li data-category="Robotics">
+          <a class="record" href="arc-robotics.html">
+            <div class="thumb robot"><img src="img/wrist-built.webp" width="1200" height="676" alt="" loading="lazy"></div><span class="record-name">Engineer Mk1</span>
+            <span class="record-context">ARC Robotics Competition · Advanced Robotics at UW</span>
+            <span class="compact-context">ARUW · Competition</span>
+          </a>
+        </li>
+        <li data-category="Robotics">
+          <a class="record" href="tennis-buddy.html">
+            <div class="thumb tennis"><img src="img/tennis-build.jpg" width="1200" height="676" alt="" loading="lazy"></div><span class="record-name">Tennis Buddy</span>
+            <span class="record-context">24 Hour Hardware Hackathon</span>
+            <span class="compact-context">24 Hour Hackathon</span>
+          </a>
+        </li>
+        <li data-category="Design">
+          <a class="record" href="fall-prevention-harness.html">
+            <div class="thumb cad"><img src="img/harness-room.jpg" width="514" height="396" alt="" loading="lazy"></div><span class="record-name">Elderly Harness</span>
+            <span class="record-context">ASME · 6 Hour CADathon · 1st place</span>
+            <span class="compact-context">ASME · 1st place</span>
+          </a>
+        </li>
+        <li data-category="Robotics">
+          <a class="record" href="swerve-drive.html">
+            <div class="thumb cad"><img src="img/swerve-chassis.webp" width="520" height="241" alt="" loading="lazy"></div><span class="record-name">Swerve Drive</span>
+            <span class="record-context">Personal Design Project</span>
+            <span class="compact-context">Personal Project</span>
+          </a>
+        </li>
+        <li data-category="Design">
+          <a class="record" href="bldc-motor.html">
+            <div class="thumb motor"><img src="img/bldc-print.jpg" width="381" height="676" alt="" loading="lazy"></div><span class="record-name">BLDC Motor</span>
+            <span class="record-context">Learning Project · In progress</span>
+            <span class="compact-context">In progress</span>
+          </a>
+        </li>
+        <li data-category="Robotics">
+          <a class="record" href="frc-mentor.html">
+            <div class="thumb frc"><img src="img/mentor-field.jpg" width="900" height="505" alt="" loading="lazy"></div><span class="record-name"><span class="full-title">FIRST Robotics · Mentorship</span><span class="brief-title">FRC Mentorship</span></span>
+            <span class="record-context">2025 Season</span>
+            <span class="compact-context">2025 Season</span>
+          </a>
+        </li>
+        <li data-category="Robotics">
+          <a class="record" href="frc-lead.html">
+            <div class="thumb lead"><img src="img/lead-robot.jpg" width="720" height="540" alt="" loading="lazy"></div><span class="record-name"><span class="full-title">FIRST Robotics · Mechanical Lead</span><span class="brief-title">FRC Mechanical Lead</span></span>
+            <span class="record-context">2023 Season</span>
+            <span class="compact-context">2023 Season</span>
+          </a>
+        </li>
+        <li data-category="Robotics">
+          <a class="record" href="nerf-turret.html">
+            <div class="thumb team"><img src="img/turret-team.jpg" width="598" height="399" alt="" loading="lazy"></div><span class="record-name">Two-Axis Nerf Turret</span>
+            <span class="record-context">24 Hour Hardware Hackathon · 2nd place</span>
+            <span class="compact-context">Hackathon · 2nd place</span>
+          </a>
+        </li>
+        <li data-category="Design">
+          <a class="record" href="flashlight.html">
+            <div class="thumb cad"><img src="img/flashlight-fea.jpg" width="624" height="288" alt="" loading="lazy"></div><span class="record-name"><span class="full-title">Flashlight Body Optimization</span><span class="brief-title">Flashlight Body</span></span>
+            <span class="record-context">Class Project · SolidWorks Simulation</span>
+            <span class="compact-context">FEA · Optimization</span>
+          </a>
+        </li>
+        <li data-category="Robotics">
+          <a class="record" href="battlebot.html">
+            <div class="thumb cad"><img src="img/beetleweight.webp" width="693" height="321" alt="" loading="lazy"></div><span class="record-name">Beetle Weight Battlebot</span>
+            <span class="record-context">Crimson Robotics</span>
+            <span class="compact-context">Crimson Robotics</span>
+          </a>
+        </li>
+      </ul>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <div><a class="small-name" href="index.html">Casey Frantz</a><p>Mechanical Engineering · University of Washington</p></div>
+      <div class="contact">
+        <a href="mailto:cfrant@uw.edu"><svg class="icon email-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Email</a>
+        <a href="https://www.linkedin.com/in/cfrantz50/" target="_blank" rel="noopener"><svg class="icon linkedin-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path stroke-width="2" d="M7.6 10v7m0-10v.2M11.6 17v-7m0 3.2a2.7 2.7 0 0 1 5.4 0V17"/></svg>LinkedIn</a>
+      </div>
+      <a class="folio-link" href="casey-frantz-portfolio.pdf" target="_blank" rel="noopener"><svg class="icon pdf-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 2.5h9.5L20 8v13.5H5zM14 3v5.5h5.5M8.5 13H16m-7.5 4H14"/></svg> Portfolio PDF</a>
+    </div>
+  </footer>
 </body>
 </html>
