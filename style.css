@@ -113,9 +113,6 @@ p a, .case-link { color: var(--purple); font-weight: 550 }
 .work .indexed { margin-top: 0 }
 .records { padding: 0; list-style: none; border-block-start: 1px solid var(--line) }
 .compact-context, .brief-title { display: none }
-.thumb.chamber { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--line) }
-.thumb.chamber img { min-height: 0; min-width: 0 }
-.thumb.chamber img:first-child { object-fit: contain; background: white }
 .record { display: grid; grid-template-columns: 118px 1fr 35%; align-items: center; gap: var(--gap); padding-block: 15px; border-bottom: 1px solid var(--line) }
 .record-name { font-size: clamp(1.24rem, 1.65vw, 1.7rem); line-height: 1.2; font-weight: 550; letter-spacing: -.02em }
 .thumb { height: 73px }
@@ -178,9 +175,7 @@ figcaption { font-size: .9rem; margin-top: .7rem }
 .plate:is(.drawing, .contain) .enlarge { background: white }
 .plate.linework .enlarge { background: #050505 }
 .plate.dark-cad .enlarge { background: #29292b }
-.bench-compare .views, .swerve-views .views { font-size: 1.1rem }
-.bench-compare .views { justify-content: flex-end; margin-top: .6em }
-.bench-photo img { aspect-ratio: 16/9; object-fit: contain }
+.swerve-views .views { font-size: 1.1rem }
 .swerve-views .views { justify-content: center; margin-bottom: .85em }
 .swerve-views .enlarge { display: flex; justify-content: center; padding-block: 16px; --module: min(60vw, 530px); background: #f8f7f9 }
 .callouts { position: absolute; height: var(--module); pointer-events: none; top: 16px; left: 50%; transform: translateX(-50%); fill: var(--purple); font: 530 13px Archivo, sans-serif }
@@ -275,7 +270,7 @@ html:has(.lightbox[open]) { overflow: hidden }
 .evidence .dark-cad .enlarge { background-color: #29292b }
 .evidence > .plate:not(.technical,.drawing) img { object-fit: cover }
 .twin .plate img, .uneven .plate img { height: min(23vw,350px) }
-.portrait .plate img, .chamber-layout .plate img { height: min(32vw,450px) }
+.portrait .plate img { height: min(32vw,450px) }
 #imu .plate img { height: auto }
 #imu .enlarge { background: var(--paper) }
 .sequence { display: block }
@@ -316,7 +311,7 @@ html:has(.lightbox[open]) { overflow: hidden }
   .project-row:first-of-type .evidence { order: -1 }
   .evidence > .plate img { height: min(53vw,390px) }
   .twin .plate img, .uneven .plate img { height: min(38vw,330px) }
-  .portrait .plate img, .chamber-layout .plate img { height: min(56vw,420px) }
+  .portrait .plate img { height: min(56vw,420px) }
   .sequence .plate img { height: 25vw }
   .project-row .swerve-views .enlarge { --module: min(92vw,410px) }
   .flashlight .plate img, .battlebot .technical img, .swerve-drive .technical img { height: auto }
