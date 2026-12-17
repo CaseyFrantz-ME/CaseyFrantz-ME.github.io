@@ -25,45 +25,45 @@
     <article>
       <header class="story-heading">
         <div><h1>Tennis Buddy</h1><p class="context">24 Hour Hardware Hackathon</p></div>
-        <p class="lead">Tennis Buddy is an autonomous-capable robot that acts as a tennis training partner, firing consistent volleys with adjustable spin. We designed and built all of it in 24 hours, including machining the polycarbonate plates.</p>
       </header>
-      <figure class="plate single ">
+
+      <section class="project-row ">
+        <div class="copy"><h2>Overview</h2><p>Tennis Buddy is an autonomous-capable robot that acts as a tennis training partner, firing consistent volleys with adjustable spin. It has a full drivetrain, a flywheel shooter, an actuated hood, gravity-fed loading, onboard cameras, and a laptop interface. We designed and built all of it in 24 hours, including machining the polycarbonate plates.</p><h2>My Role</h2><p>I led the robot's design and built the shooting and hood mechanisms from concept to finished hardware. I also helped finalize the drivetrain, loading, and control subsystems so the full system came together inside the hackathon window.</p></div>
+        <div class="evidence"><figure class="plate ">
           <a href="img/tennis-interface.jpg" class="enlarge" aria-label="Enlarge image — Tennis Buddy and the laptop interface at the end of the hackathon.">
             <img src="img/tennis-interface.jpg" width="1200" height="676" alt="Tennis Buddy and the laptop interface at the end of the hackathon." loading="eager">
             <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
           </a>
           <figcaption>Tennis Buddy and the laptop interface at the end of the hackathon.</figcaption>
-        </figure>
-      <section class="spread ">
-        <div class="copy"><h2>My Role</h2><p>I led the robot’s design and built the shooting and hood mechanisms from concept to finished hardware. I also helped finalize the drivetrain, loading and control subsystems.</p><h3>Hood Mechanism</h3><p>The hood is servo-actuated through herringbone gears, which keep the motion smooth and cut backlash. It fits in a tight envelope and adjusts the launch angle repeatably from shot to shot. This is the subsystem I’m most proud of.</p></div>
-        <div class="plates">
-          <figure class="plate contain">
+        </figure></div>
+      </section>
+
+      <section class="project-row twin">
+        <div class="copy"><h2>Shooting Mechanism</h2><p>Two 4000 W BLDC skateboard motors spin the flywheels. Running the two wheels at different speeds sets the spin, so the robot can put topspin or backspin on the ball or hit it flat.</p><h2>Hood Mechanism</h2><p>The hood is servo-actuated through herringbone gears, which keep the motion smooth and cut backlash. It fits in a tight envelope and adjusts the launch angle repeatably from shot to shot. This is the subsystem I'm most proud of.</p></div>
+        <div class="evidence"><figure class="plate technical">
           <a href="img/tennis-section.jpg" class="enlarge" aria-label="Enlarge image — The hood and flywheels in section.">
-            <img src="img/tennis-section.jpg" width="407" height="409" alt="The hood and flywheels in section." loading="lazy">
+            <img src="img/tennis-section.jpg" width="407" height="409" alt="The hood and flywheels in section." loading="eager">
             <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
           </a>
           <figcaption>The hood and flywheels in section.</figcaption>
-        </figure>
-        <figure class="plate contain">
-          <a href="img/tennis-cad.jpg" class="enlarge" aria-label="Enlarge image — The assembly in CAD.">
-            <img src="img/tennis-cad.jpg" width="447" height="379" alt="The assembly in CAD." loading="lazy">
+        </figure><figure class="plate technical">
+          <a href="img/tennis-cad.jpg" class="enlarge" aria-label="Enlarge image — Shooter assembly in CAD.">
+            <img src="img/tennis-cad.jpg" width="447" height="379" alt="Shooter assembly in CAD." loading="lazy">
             <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
           </a>
-          <figcaption>The assembly in CAD.</figcaption>
-        </figure>
-        </div>
+          <figcaption>Shooter assembly in CAD.</figcaption>
+        </figure></div>
       </section>
-      <section class="spread reverse">
-        <div class="copy"><h2>Ball Handling</h2><p>The robot holds 9 balls and feeds them by gravity. A compliant wheel indexer separates one ball at a time for continuous volleys.</p><p>Running the two flywheels at different speeds sets the spin, so the robot can put topspin or backspin on the ball or hit it flat.</p><h3>Drivetrain and Controls</h3><p>Mecanum wheels give the robot omnidirectional movement. An ESP32 handles Wi-Fi control, and the onboard cameras connect to the laptop interface.</p></div>
-        <div class="plates">
-          <figure class="plate ">
+
+      <section class="project-row ">
+        <div class="copy"><h2>Ball Handling</h2><p>The robot holds 9 balls and feeds them by gravity. A compliant-wheel indexer separates one ball at a time and loads it into the shooter for continuous volleys.</p><h2>Drivetrain</h2><p>Mecanum wheels give the robot omnidirectional movement, so it can reposition and hold placement anywhere on the court.</p><h2>Control &amp; Vision</h2><p>An ESP32 handles Wi-Fi control, and the onboard cameras connect to the laptop interface.</p></div>
+        <div class="evidence"><figure class="plate ">
           <a href="img/tennis-build.jpg" class="enlarge" aria-label="Enlarge image — The completed mechanism and magazine on the bench.">
             <img src="img/tennis-build.jpg" width="1200" height="676" alt="The completed mechanism and magazine on the bench." loading="lazy">
             <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
           </a>
           <figcaption>The completed mechanism and magazine on the bench.</figcaption>
-        </figure>
-        </div>
+        </figure></div>
       </section>
 
     </article>

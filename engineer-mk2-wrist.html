@@ -25,76 +25,121 @@
     <article>
       <header class="story-heading">
         <div><h1>Engineer Mk2 Wrist</h1><p class="context">Advanced Robotics at UW · In progress</p></div>
-        <p class="lead">I’m designing the wrist mechanism for our 2027 Engineer robot. The new fork supports the pitch axis on both sides. The gripper mounts directly to the last roll motor.</p>
       </header>
-
-      <figure class="wrist-view">
-        <div class="views" role="group" aria-label="Assembly">
-          <button type="button" data-model="mechanism" aria-pressed="true">Wrist</button>
-          <button type="button" data-model="assembly" aria-pressed="false">With gripper</button>
-        </div>
-        <div class="orbit-art">
-          <div class="rotor" data-prefix="mechanism" role="slider" aria-label="Rotate wrist" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="352.5" aria-valuenow="0" aria-valuetext="0 degrees" tabindex="0">
-            <img src="img/wrist/mechanism-00.webp" width="1600" height="1152" alt="Wrist assembly in SolidWorks" draggable="false" fetchpriority="high">
+      <section class="wrist-intro" aria-label="Wrist design">
+        <figure class="wrist-view">
+          <div class="views" role="group" aria-label="Assembly">
+            <button type="button" data-model="mechanism" aria-pressed="true">Wrist</button>
+            <button type="button" data-model="assembly" aria-pressed="false">With gripper</button>
           </div>
-        </div>
-        <figcaption>
-          <span class="spin-label"><svg class="icon spin-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M7 16c-3.5-.8-5.5-2.2-5.5-4C1.5 9.2 6.2 7 12 7s10.5 2.2 10.5 5c0 2.7-4.1 4.7-9.7 5M16 13.5 12.5 17l3.5 3.5M12 3v8"/></svg>Drag to rotate</span>
-          <button type="button" class="home-angle">Reset view</button>
-        </figcaption>
-      </figure>
-      <section class="wrist-details">
+          <div class="orbit-art">
+            <div class="rotor" data-prefix="mechanism" role="slider" aria-label="Rotate wrist" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="352.5" aria-valuenow="0" aria-valuetext="0 degrees" tabindex="0">
+              <img src="img/wrist/mechanism-00.webp" width="1600" height="1152" alt="Wrist assembly in SolidWorks" draggable="false" fetchpriority="high">
+            </div>
+          </div>
+          <figcaption>
+            <span class="spin-label"><svg class="icon spin-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M7 16c-3.5-.8-5.5-2.2-5.5-4C1.5 9.2 6.2 7 12 7s10.5 2.2 10.5 5c0 2.7-4.1 4.7-9.7 5M16 13.5 12.5 17l3.5 3.5M12 3v8"/></svg>Drag to rotate</span>
+            <button type="button" class="home-angle">Reset view</button>
+          </figcaption>
+        </figure>
         <div class="copy">
+          <h2>My work</h2>
+          <p>I’m designing the wrist mechanism for our 2027 Engineer robot. The new fork supports the pitch axis on both sides. The gripper mounts directly to the last roll motor.</p>
           <h2>Wrist Mechanism</h2>
           <p>I used a master sketch in SolidWorks to lay out the motor locations, bolt circles and plate profiles. All of the fork plates reference the same sketch.</p>
-          <p>There are two SteadyWin GIM3505-36 motors, one for roll and one for pitch. The pitch motor drives one side of the fork. A bearing supports the opposite side. I mounted a DM-J3507 between the wrist and the gripper for the last roll axis.</p>
+          <p>There are two SteadyWin GIM3505-36 motors, one for roll and one for pitch. The pitch motor drives one side of the fork. A bearing supports the opposite side. A DM-J3507 sits between the wrist and the gripper for the last roll axis.</p>
         </div>
+      </section>
+      <section class="wrist-details fork">
+        <h2>Pitch fork</h2>
         <figure class="plate drawing">
-          <a href="img/wrist/wrist-side.webp" class="enlarge" aria-label="Enlarge image — Side view of the pitch fork and gripper motor.">
-            <img src="img/wrist/wrist-side.webp" width="1200" height="660" alt="Side view of the pitch fork and gripper motor." loading="lazy">
+          <a href="img/wrist/wrist-side.webp" class="enlarge" aria-label="Enlarge image — Side view of the pitch fork and DM-J3507 roll motor.">
+            <img src="img/wrist/wrist-side.webp" width="1200" height="660" alt="Side view of the pitch fork and DM-J3507 roll motor." loading="lazy">
+            <svg class="motor-labels" viewBox="0 0 1200 660" aria-hidden="true">
+              <path d="M474 151 V268 M1065 151 V268 M836 522 V400" fill="none" stroke="currentColor" stroke-width="4"/>
+              <g fill="currentColor" stroke="white" stroke-width="4">
+                <circle cx="474" cy="268" r="10"/><circle cx="1065" cy="268" r="10"/><circle cx="836" cy="400" r="10"/>
+              </g>
+              <g fill="currentColor" text-anchor="middle">
+                <text x="474" y="128">Roll</text>
+                <text x="1065" y="128">Gripper roll</text>
+                <text x="836" y="574">Pitch</text>
+              </g>
+            </svg>
             <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
           </a>
-          <figcaption>Side view of the pitch fork and gripper motor.</figcaption>
+          <figcaption>Side view of the pitch fork and DM-J3507 roll motor.</figcaption>
         </figure>
         <figure class="plate drawing">
-          <a href="img/wrist/wrist-plan.webp" class="enlarge" aria-label="Enlarge image — Top view showing both sides of the fork.">
-            <img src="img/wrist/wrist-plan.webp" width="1200" height="660" alt="Top view showing both sides of the fork." loading="lazy">
+          <a href="img/wrist/wrist-plan.webp" class="enlarge" aria-label="Enlarge image — Top view showing the pitch motor and bearing on opposite sides of the fork.">
+            <img src="img/wrist/wrist-plan.webp" width="1200" height="660" alt="Top view showing the pitch motor and bearing on opposite sides of the fork." loading="lazy">
             <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
           </a>
-          <figcaption>Top view showing both sides of the fork.</figcaption>
+          <figcaption>Top view showing the pitch motor and bearing on opposite sides of the fork.</figcaption>
         </figure>
       </section>
-      <section class="wrist-details">
+      <section class="project-row twin" id="imu">
+        <div class="copy">
+          <h2>IMU Boards</h2>
+          <p>There’s an IMU on each side of the pitch joint. I shaped the covers to follow the profile of the fork. I’ve made them transparent here so you can see the boards underneath.</p>
+        </div>
+        <div class="evidence">
+          <figure class="plate technical">
+          <a href="img/wrist/imu-motor.webp" class="enlarge" aria-label="Enlarge image — Pitch motor side.">
+            <img src="img/wrist/imu-motor.webp" width="1080" height="720" alt="Pitch motor side." loading="lazy">
+            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
+          </a>
+          <figcaption>Pitch motor side.</figcaption>
+        </figure>
+          <figure class="plate technical">
+          <a href="img/wrist/imu-idler.webp" class="enlarge" aria-label="Enlarge image — Bearing side.">
+            <img src="img/wrist/imu-idler.webp" width="1080" height="720" alt="Bearing side." loading="lazy">
+            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
+          </a>
+          <figcaption>Bearing side.</figcaption>
+        </figure>
+        </div>
+      </section>
+      <section class="project-row twin">
         <div class="copy">
           <h2>Electronics</h2>
-          <p>I mounted the XT30 breakout board on standoffs at the back of the wrist. There are two IMUs on the wrist, with covers that follow the profile of the pitch joint.</p>
+          <p>The XT30 breakout board mounts on standoffs at the back of the wrist.</p>
         </div>
-        <figure class="plate drawing">
+        <div class="evidence">
+          <figure class="plate drawing">
           <a href="img/wrist/wrist-back.webp" class="enlarge" aria-label="Enlarge image — XT30 breakout board and rear mounting plate.">
             <img src="img/wrist/wrist-back.webp" width="1200" height="660" alt="XT30 breakout board and rear mounting plate." loading="lazy">
             <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
           </a>
           <figcaption>XT30 breakout board and rear mounting plate.</figcaption>
         </figure>
-        <figure class="plate drawing">
+          <figure class="plate drawing">
           <a href="img/wrist/wrist-underside.webp" class="enlarge" aria-label="Enlarge image — IMU cover on the bearing side of the fork.">
             <img src="img/wrist/wrist-underside.webp" width="1200" height="660" alt="IMU cover on the bearing side of the fork." loading="lazy">
             <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
           </a>
           <figcaption>IMU cover on the bearing side of the fork.</figcaption>
         </figure>
+        </div>
       </section>
       <section class="wrist-final">
-        <h2>Full Assembly</h2>
+        <h2>Full Assembly in CAD</h2>
         <figure class="plate drawing">
-          <a href="img/wrist/gripper.webp" class="enlarge" aria-label="Enlarge image — My wrist mechanism with the team’s gripper mounted.">
-            <img src="img/wrist/gripper.webp" width="1600" height="885" alt="My wrist mechanism with the team’s gripper mounted." loading="lazy">
+          <a href="img/wrist/gripper.webp" class="enlarge" aria-label="Enlarge image — My wrist mechanism with the team’s gripper in CAD.">
+            <img src="img/wrist/gripper.webp" width="1600" height="885" alt="My wrist mechanism with the team’s gripper in CAD." loading="lazy">
             <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
           </a>
-          <figcaption>My wrist mechanism with the team’s gripper mounted.</figcaption>
+          <figcaption>My wrist mechanism with the team’s gripper in CAD.</figcaption>
         </figure>
       </section>
 
+      <section class="build" id="build">
+        <h2>Build</h2>
+        <div class="worksite">
+          <h3>Under construction</h3>
+          <p>I haven’t built the Mk2 wrist yet. The views above are from my SolidWorks assembly.</p>
+        </div>
+      </section>
     </article>
     <nav class="turn-page" aria-label="More projects">
       <a href="index.html#work"><svg class="icon index-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path stroke-width="2" d="M3 5h18M3 12h18M3 19h18"/></svg> All projects</a>

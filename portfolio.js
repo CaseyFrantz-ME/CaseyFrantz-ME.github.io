@@ -3,7 +3,6 @@
 // Every frame comes from the same camera orbit around the wrist assembly.
 function mountTurntable(rotor) {
   const photo = rotor.querySelector('img');
-  const bearing = rotor.closest('.orbit-art').querySelector('.bearing');
   const count = 48;
   const step = 360 / count;
   let frames = [];
@@ -46,7 +45,6 @@ function mountTurntable(rotor) {
       const degrees = next * step;
       rotor.setAttribute('aria-valuenow', degrees);
       rotor.setAttribute('aria-valuetext', degrees + ' degrees');
-      bearing?.setAttribute('transform', 'rotate(' + degrees + ' 200 200)');
       fit();
     }
     if (frame.complete && frame.naturalWidth) update();
@@ -117,8 +115,6 @@ function mountIndex(work) {
     for (const button of buttons) {
       button.setAttribute('aria-pressed', button.dataset.layout === mode);
     }
-    work.querySelector('#selected').hidden = index;
-    work.querySelector('.more-heading').hidden = index;
     work.querySelector('.filter-row').hidden = !index;
     let total = 0;
     for (const row of records) {

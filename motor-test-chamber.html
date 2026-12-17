@@ -25,10 +25,28 @@
     <article>
       <header class="story-heading">
         <div><h1>Motor Life Test Chamber</h1><p class="context">Internship</p></div>
-        <p class="lead">The Motor Life Test Chamber runs motors through long or short endurance tests using different throttle blip profiles. It runs 8 motors at once, and an actuator up top rotates them to mimic the gyroscopic loading a motor sees in flight.</p>
       </header>
 
-      <div class="bench-compare" data-switcher>
+      <section class="project-row twin chamber-layout">
+        <div class="copy"><h2>Overview</h2><p>The Motor Life Test Chamber runs motors through long or short endurance tests using different throttle blip profiles, and measures efficiency by reading current and voltage at the ESC. It runs 8 motors at once, and an actuator up top rotates them to mimic the gyroscopic loading a motor sees in flight.</p></div>
+        <div class="evidence"><figure class="plate technical">
+          <a href="img/chamber-cad-redacted.jpg" class="enlarge" aria-label="Enlarge image — Motor layout in CAD.">
+            <img src="img/chamber-cad-redacted.jpg" width="371" height="518" alt="Motor layout in CAD." loading="eager">
+            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
+          </a>
+          <figcaption>Motor layout in CAD.</figcaption>
+        </figure><figure class="plate technical">
+          <a href="img/chamber-build.jpg" class="enlarge" aria-label="Enlarge image — The assembled test chamber.">
+            <img src="img/chamber-build.jpg" width="451" height="800" alt="The assembled test chamber." loading="eager">
+            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
+          </a>
+          <figcaption>The assembled test chamber.</figcaption>
+        </figure></div>
+      </section>
+
+      <section class="project-row ">
+        <div class="copy"><h2>Operator Process Improvements</h2><p>Before, there was barely any desk space to assemble motors and no defined test cycle. Swapping motors in and out was slow and clunky.</p><p>I mapped the workflow with a flowchart, wrote an SOP, and reorganized the space around it. Custom jigs now handle assembling the dovetails on the motors. Overall cycle time dropped from 10 min to 4 min.</p></div>
+        <div class="evidence"><div class="bench-compare" data-switcher>
         <div class="bench-photo" id="after"><figure class="plate ">
           <a href="img/chamber-after.jpg" class="enlarge" aria-label="Enlarge image — After · Dovetail jigs and dedicated areas for assembly and unloading.">
             <img src="img/chamber-after.jpg" width="800" height="451" alt="After · Dovetail jigs and dedicated areas for assembly and unloading." loading="eager">
@@ -47,68 +65,44 @@
           <button type="button" aria-pressed="false" data-target="before">Before</button>
           <button type="button" aria-pressed="true" data-target="after">After</button>
         </div>
-      </div>
-      <section class="spread ">
-        <div class="copy"><h2>Operator Process Improvements</h2><p>Before, there was barely any desk space to assemble motors and no defined test cycle. Swapping motors in and out was slow and clunky.</p><p>I mapped the workflow with a flowchart, wrote an SOP, and reorganized the space around it. Custom jigs now handle assembling the dovetails on the motors. Overall cycle time dropped from 10 min to 4 min.</p></div>
-        <div class="plates">
-          <figure class="plate contain tall">
-          <a href="img/chamber-cad-redacted.jpg" class="enlarge" aria-label="Enlarge image — Motor layout in CAD.">
-            <img src="img/chamber-cad-redacted.jpg" width="371" height="518" alt="Motor layout in CAD." loading="lazy">
-            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
-          </a>
-          <figcaption>Motor layout in CAD.</figcaption>
-        </figure>
-        <figure class="plate tall">
-          <a href="img/chamber-build.jpg" class="enlarge" aria-label="Enlarge image — The assembled test chamber.">
-            <img src="img/chamber-build.jpg" width="451" height="800" alt="The assembled test chamber." loading="lazy">
-            <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
-          </a>
-          <figcaption>The assembled test chamber.</figcaption>
-        </figure>
-        </div>
+      </div></div>
       </section>
-      <section class="spread reverse">
-        <div class="copy"><h2>Active Motor Cooling</h2><p>I designed the cooling manifolds directly into the motors’ 3D printed mounts, fed by a single fitting into each mount. Routing the air through the mount itself put cooling right at the motor and cut the time to cool in half.</p></div>
-        <div class="plates">
-          <figure class="plate contain">
-          <a href="img/chamber-cooling.jpg" class="enlarge" aria-label="Enlarge image — Section through the air channel in a printed mount.">
-            <img src="img/chamber-cooling.jpg" width="347" height="291" alt="Section through the air channel in a printed mount." loading="lazy">
+
+      <section class="project-row">
+        <div class="copy"><h2>Active Motor Cooling</h2><p>I designed the cooling manifolds directly into the motors' 3D-printed mounts, fed by a single fitting into each mount. Routing the air through the mount itself put cooling right at the motor and cut the time to cool in half.</p></div>
+        <div class="evidence"><figure class="plate technical">
+          <a href="img/chamber-cooling.jpg" class="enlarge" aria-label="Enlarge image — Air channel in a 3D-printed motor mount.">
+            <img src="img/chamber-cooling.jpg" width="347" height="291" alt="Air channel in a 3D-printed motor mount." loading="lazy">
             <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
           </a>
-          <figcaption>Section through the air channel in a printed mount.</figcaption>
-        </figure>
-        </div>
+          <figcaption>Air channel in a 3D-printed motor mount.</figcaption>
+        </figure></div>
       </section>
-      <section class="spread ">
-        <div class="copy"><h2>Power Supply Box</h2><p>I designed the internal layout and built all the wire harnesses. I laid it out to fit the supplies as compactly as possible while still leaving full access to every terminal for wiring and service.</p></div>
-        <div class="plates">
-          <figure class="plate ">
-          <a href="img/chamber-power.jpg" class="enlarge" aria-label="Enlarge image — Power distribution box and wiring harnesses.">
-            <img src="img/chamber-power.jpg" width="800" height="451" alt="Power distribution box and wiring harnesses." loading="lazy">
+      <section class="project-row">
+        <div class="copy"><h2>Power Supply Box</h2><p>I designed the internal layout and built all the wire harnesses. I laid it out to fit the supplies as compactly as possible while still leaving full access to every terminal for wiring and service.</p></div><div class="evidence"><figure class="plate ">
+          <a href="img/chamber-power.jpg" class="enlarge" aria-label="Enlarge image — Power supply box and wiring harnesses.">
+            <img src="img/chamber-power.jpg" width="800" height="451" alt="Power supply box and wiring harnesses." loading="lazy">
             <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
           </a>
-          <figcaption>Power distribution box and wiring harnesses.</figcaption>
-        </figure>
-        </div>
+          <figcaption>Power supply box and wiring harnesses.</figcaption>
+        </figure></div>
       </section>
-      <section class="spread reverse">
-        <div class="copy"><h2>Temperature Control (PID AC)</h2><p>I put the chamber’s air conditioning under closed-loop PID control. I harvested the AC’s IR command signals and retransmitted them from an Arduino and an IR transmitter. I tuned the loop myself and built in hysteresis so the compressor wouldn’t short-cycle.</p></div>
-        <div class="plates">
-          <figure class="plate contain">
+
+      <section class="project-row uneven">
+        <div class="copy"><h2>Temperature Control (PID AC)</h2><p>I put the chamber's air conditioning under closed-loop PID control by hacking its IR receiver. I harvested the AC's IR command signals and retransmitted them from an Arduino and an IR transmitter, so the controller could drive the unit directly, allowing for complete automated cycling. I tuned the loop myself and built in hysteresis so the AC compressor cycles gently instead of short-cycling, which protects its lifespan while still holding a stable test temperature.</p></div>
+        <div class="evidence"><figure class="plate technical">
           <a href="img/chamber-control.jpg" class="enlarge" aria-label="Enlarge image — Chamber temperature controls.">
             <img src="img/chamber-control.jpg" width="1200" height="676" alt="Chamber temperature controls." loading="lazy">
             <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
           </a>
           <figcaption>Chamber temperature controls.</figcaption>
-        </figure>
-        <figure class="plate tall">
+        </figure><figure class="plate technical">
           <a href="img/chamber-ir.jpg" class="enlarge" aria-label="Enlarge image — Arduino and infrared transmitter.">
             <img src="img/chamber-ir.jpg" width="676" height="1200" alt="Arduino and infrared transmitter." loading="lazy">
             <span class="expand-mark"><svg class="icon expand-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></span>
           </a>
           <figcaption>Arduino and infrared transmitter.</figcaption>
-        </figure>
-        </div>
+        </figure></div>
       </section>
 
     </article>
